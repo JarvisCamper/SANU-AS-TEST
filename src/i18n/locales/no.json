@@ -1,0 +1,1181 @@
+{
+  "header": {
+    "nav": {
+      "products": "Produkter",
+      "viewAllProducts": "Vis alle produkter",
+      "story": "Om oss",
+      "about": "Om oss",
+      "partners": "Våre partnere",
+      "contact": "Kontakt",
+      "home": "Hjem"
+    },
+    "cart": "Handlekurv",
+    "menu": "Meny",
+    "instagramAria": "Følg oss på Instagram",
+    "language": "Språk"
+  },
+  "sections": {
+    "products": "Våre produkter",
+    "separatorAria": "Skillelinje: {{label}}"
+  },
+  "hero": {
+    "eyebrow": "100 % bomull. 0 mikroplast. Trygt for alle babyer og barn",
+    "title": "Fargerike kosedyr i 100% bomull. Ingen farlige kjemikalier. For de små.",
+    "tagline": "Småen / Sanu / सानु / Little one",
+    "subtitle": "",
+    "cta": "Utforsk dyrene",
+    "secondaryCta": "Vår historie",
+    "featuredLabel": "Ukens favoritt",
+    "topSellerLabel": "Ukens bestselger",
+    "moreLabel": "Flere små venner",
+    "viewAll": "Se alle"
+  },
+  "editorial": {
+    "readMore": "Les mer",
+    "showLess": "Vis mindre"
+  },
+  "trustBar": {
+    "microplastic": "Fritt for mikroplast",
+    "cotton": "100 % bomull",
+    "fairtrade": "Fairtrade produsert i Nepal",
+    "fairtradeMobile": "Fairtrade"
+  },
+  "welcomeBanner": {
+    "intro": "Velkommen til Sanus verden!",
+    "body": "GRATIS FRAKT ved kjøp av tre eller flere dyr HJEMMELEVERING over hele Norge",
+    "deal": "Bare 999 kr for 3 dyr",
+    "close": "Lukk"
+  },
+  "cookies": {
+    "text": "Vi bruker informasjonskapsler for nødvendige funksjoner, bedre brukeropplevelse og analyse av hvordan tjenestene våre brukes. Ved å klikke Godta samtykker du til bruk av informasjonskapsler og bekrefter at du godtar våre <termsLink>vilkår og betingelser</termsLink>. Vi selger eller deler ikke personopplysningene dine.",
+    "accept": "Godta",
+    "close": "Lukk"
+  },
+  "products": {
+    "babyTitle": "For barn",
+    "dogTitle": "For hunder",
+    "ourAnimals": "Våre dyr",
+    "soldOut": "Utsolgt",
+    "outOfStock": "Utsolgt",
+    "lowStock": "Få igjen",
+    "bestseller": "Mest solgt",
+    "addToCart": "Legg i kurv",
+    "waitlist": "Venteliste",
+    "prevColor": "Forrige farge",
+    "nextColor": "Neste farge",
+    "pickColorTitle": "Velg en farge",
+    "pickColorDescription": "Dette produktet finnes i flere farger. Velg fargen du vil legge i kurven.",
+    "variantFallback": "Variant",
+    "color": "Farge:",
+    "inStock": "På lager",
+    "shareAria": "Del produkt",
+    "linkCopied": "Lenke kopiert til utklippstavlen",
+    "stockOnly": "Du har allerede maks tilgjengelig antall i handlekurven.",
+    "stockAvailable": "Tilgjengelig",
+    "available": "Tilgjengelig",
+    "addToCartFull": "Legg i handlekurv",
+    "showLess": "Skjul",
+    "readMore": "Les mer",
+    "outOfStockWithProduct": "{{product}} er utsolgt",
+    "stockOnlyWithProduct": "Du har allerede maks tilgjengelig antall av {{product}} i handlekurven.",
+    "collectionCount_one": "{{count}} produkt i {{collection}}",
+    "collectionCount_other": "{{count}} produkter i {{collection}}",
+    "seeAllInCollection": "Se alle {{count}} produkter i {{collection}}",
+    "browseCollection": "Utforsk {{collection}}-kolleksjonen",
+    "browseAllInCollection": "Se alt i {{collection}}-kolleksjonen",
+    "showAll": "Se alle",
+    "comingSoon": "Kommer snart",
+    "comingSoonBody": "En ny liten venn gjør seg klar.",
+    "moreProductsInCollection_one": "+ {{count}} flere produkt i {{collection}}",
+    "moreProductsInCollection_other": "+ {{count}} flere produkter i {{collection}}"
+  },
+  "waitlistForm": {
+    "title": "Få beskjed når varen er tilbake!",
+    "description": "Skriv inn e-posten din, så gir vi deg beskjed når {{product}} er på lager igjen.",
+    "emailPlaceholder": "din@epost.no",
+    "submit": "Meld meg på",
+    "sending": "Sender...",
+    "joined": "Du er på ventelisten!",
+    "joinedDescription": "Vi sender deg en e-post når {{product}} er tilbake på lager.",
+    "invalidEmail": "Vennligst skriv inn en gyldig e-postadresse",
+    "alreadyOnList": "Du er allerede på ventelisten for dette produktet!",
+    "error": "Noe gikk galt. Prøv igjen.",
+    "success": "Du er på ventelisten! Vi gir deg beskjed. Ikke glem å sjekke søppelposten."
+  },
+  "story": {
+    "title": "Mer enn et kosedyr",
+    "p1": "Visste du at \"Sanu\" betyr \"småen?\" Vi startet Sanu fordi vi brenner for at barn skal kunne leke med fargerike kosedyr som er både trygge å leke med og bærekraftig for miljøet.",
+    "p2": "Alle dyrene er håndlaget i 100 prosent bomull, helt uten mikroplast, syntetiske materialer og farlige kjemikalier. Vi jobber direkte med Women´s Skills and Development Organization, et Fairtrade selskap Katmandu, Nepal. Kvinnene jobber under gode arbeidsforhold og får mulighet til å utvikle ulike ferdigheter.",
+    "p3": "Når du velger Sanu, gir du barnet en trygg og fargerik lekevenn, støtter Fairtrade produksjon og velger et bærekraftig alternativ til tradisjonelle bamser i polyester. Det kaller vi en vinn-vinn-vinn.",
+    "imageAlt": "Kvinne i verkstedet i Nepal omgitt av fargerike tekstilruller"
+  },
+  "quality": {
+    "behindTitle": "Historien bak Sanu",
+    "behindP1": "Nikita bodde i Nepal i tre år og har derfor et nært forhold til landet. Hun forelsket seg i de fargerike omgivelsene og de varme menneskene og inkluderende miljøet.",
+    "behindP2": "I løpet av tre år tok hun alltid med seg gaver hjem til venner og familie i Norge, men det var én gave som skilte seg ut blant venner og barna deres. Den var fargerik, leken og fantasifull: små dyreleker (bamser) laget som i tillegg er bærekraftige og etisk produsert. I dag er dessverre flere leker og bamser produsert av polyester, kjemikalier og frigjør masse mikroplast. Venner oppfordret Nikita til å komme med et alternativ på markedet og gjøre disse Sanu dyrene tilgjengelige for flere barn.",
+    "behindP3": "Så møtte Nikita Shija i juli 2025 i Nepal. Shija var umiddelbart enig i Nikitas visjon og elsket virkelig ideen bak Sanu. Hun ble med for å hjelpe med å drive Sanu fra Nepalsiden og jobber tett med produsentene og har besøkt de flere ganger.",
+    "behindP4": "I dag jobber Nikita og Shija side om side på tvers av land for å bringe Sanu til familier i Norge, og deler leker som er like gjennomtenkte som de er morsomme.",
+    "trustTitle": "Kvalitet du kan stole på",
+    "items": {
+      "microplastic": {
+        "title": "Frie for mikroplast",
+        "description": "Ingen syntetiske fibre eller plast i dyrene. Både yterstoffet og fyllet til alle dyrene er laget av 100 prosent bomull."
+      },
+      "fairtrade": {
+        "title": "Fairtrade",
+        "description": "Produsenten, WSDO & Sana Hastakala er Fairtrade sertifisert. Det betyr at du støtter etisk produksjon og en verdikjede du kan stole på."
+      },
+      "safety": {
+        "title": "Kvalitet og sikkerhet",
+        "description": "Designet for babyer og barn. Ingen løse deler, ingen skadelige stoffer."
+      }
+    }
+  },
+  "cart": {
+    "title": "Handlekurv",
+    "empty": "Handlekurven er tom",
+    "items_one": "{{count}} produkt",
+    "items_other": "{{count}} produkter",
+    "emptyHeading": "Tomt her!",
+    "emptyBody": "Legg til noen kosedyr for å komme i gang.",
+    "total": "Totalt",
+    "checkout": "Gå til kassen",
+    "checkoutDisabled": "Oppdater handlekurven først",
+    "itemSoldOut": "Utsolgt",
+    "unavailableCheckout": "Én eller flere varer i handlekurven er ikke lenger tilgjengelige. Fjern dem før du går til kassen.",
+    "freeShipping": "Gratis frakt"
+  },
+  "addedToCart": {
+    "title": "Lagt i handlekurv",
+    "description": "{{product}} er lagt i handlekurven din.",
+    "heading": "Lagt i handlekurven!",
+    "quantity": "Antall: 1",
+    "quantityLabel": "Antall",
+    "continue": "Fortsett å handle",
+    "viewCart": "Se handlekurv",
+    "checkout": "Til kassen"
+  },
+  "footer": {
+    "shortcuts": "Snarveier",
+    "newsletter": "Nyhetsbrev",
+    "newsletterDescription": "Få nyheter om nye dyr og eksklusive tilbud.",
+    "emailPlaceholder": "din@epost.no",
+    "subscribe": "Meld deg på",
+    "subscribed": "Takk! Du er nå påmeldt nyhetsbrevet",
+    "orgNumber": "Org.nr",
+    "rights": "Alle rettigheter reservert",
+    "explore": "Utforsk",
+    "policies": "Retningslinjer",
+    "orgNumberLabel": "Org.nr",
+    "social": {
+      "instagram": "Følg oss på Instagram",
+      "email": "Send oss en e-post"
+    },
+    "links": {
+      "ourAnimals": "Våre dyr",
+      "ourStory": "Vår historie",
+      "ourCraft": "Våre partnere",
+      "ourPromise": "Vårt løfte",
+      "contactUs": "Kontakt oss"
+    },
+    "policyLinks": {
+      "shippingPolicy": "Retningslinjer for frakt",
+      "returnRefundPolicy": "Retur- og refusjonspolicy",
+      "paymentPolicy": "Retningslinjer - betaling",
+      "termsConditions": "Vilkår og betingelser"
+    }
+  },
+  "policies": {
+    "shippingPolicy": {
+      "effectiveDate": "Gjeldende fra: 2026",
+      "sections": [
+        {
+          "heading": "Hvor vi sender",
+          "body": "Sanu AS sender for øyeblikket kun til adresser i Norge."
+        },
+        {
+          "heading": "Fraktkostnader",
+          "body": "Frakt koster NOK 69 for bestillinger av 1 eller 2 produkter. Bestillinger med 3 eller flere produkter leveres med gratis frakt."
+        },
+        {
+          "heading": "Leveringstid",
+          "body": "Bestillinger leveres normalt innen 2 til 4 virkedager fra kjøpsdatoen. Leveringstid kan variere. Vi varsler deg per e-post når bestillingen er sendt."
+        },
+        {
+          "heading": "Ordrebehandling",
+          "body": "Bestillingene pakkes og sendes fra Oslo, Norge. Vi gjør vårt beste for å sende bestillinger raskt. I travle perioder eller rundt høytider kan behandlingstiden være noe lenger."
+        },
+        {
+          "heading": "Spørsmål",
+          "body": "Har du spørsmål om leveringen din, kontakt oss på Sanu.as.no@gmail.com."
+        }
+      ]
+    },
+    "returnRefundPolicy": {
+      "effectiveDate": "Gjeldende fra: 2026",
+      "sections": [
+        {
+          "heading": "Skadede eller defekte varer",
+          "body": "Dersom bestillingen din ankommer skadet eller defekt, har du krav på full refusjon. Kontakt oss innen 7 dager etter mottak på Sanu.as.no@gmail.com med en beskrivelse og bilde av skaden. Vi ordner refusjonen raskt. Returfrakt for skadede varer dekkes av Sanu AS."
+        },
+        {
+          "heading": "Angre på kjøp",
+          "body": "Du har alltid 14 dagers angrerett i henhold til angrerettloven. For at angreretten skal gjelde må:",
+          "bullets": [
+            "Varen være ubrukt, uskadet og i original emballasje",
+            "Returen meldes innen 14 dager etter mottak",
+            "Kunden dekker returfrakt"
+          ],
+          "afterBullets": [
+            "Dersom du benytter angreretten for hele bestillingen og fraktkostnaden ved å sende bestillingen til deg i første omgang er høyere enn det vi faktisk har tatt betalt for (subsidiert frakt), så vil kunden også måtte betale mellomlegget mellom betalt fraktpris ved bestilling og reell fraktkostnad ved utsendelse. Dersom det er gitt fri frakt vil hele fraktkostnaden trekkes fra beløpet som refunderes.",
+            "Vi kontrollerer alle returer. Dersom varen vurderes som brukt eller ikke salgbar som ny, gjelder ikke angreretten, og kjøpsbeløpet refunderes ikke. Ønsker du varen sendt tilbake til deg må du da dekke ny frakt."
+          ]
+        },
+        {
+          "heading": "Retur og refusjon hvor opprinnelig bestilling har kvalifisert til fri frakt",
+          "body": "Dersom deler av eller hele bestillingen ønskes returnert, og restverdien av gjenstående produkter ikke kvalifiserer til fri frakt, må kunden betale kostnaden for opprinnelig frakt. "
+        },
+        {
+          "heading": "Slik starter du en retur",
+          "body": "For å returnere en vare, kontakt oss på Sanu.as.no@gmail.com innen 7 dager etter mottak av bestillingen. Oppgi bestillingsdetaljer og årsak til returen. Vi veileder deg gjennom de neste stegene."
+        },
+        {
+          "heading": "Behandling av refusjon",
+          "body": "Godkjente refusjoner tilbakeføres til den opprinnelige betalingsmetoden. Beregn noen virkedager fra vi har bekreftet returen til beløpet vises på kontoen din."
+        },
+        {
+          "heading": "Varer som ikke kan returneres",
+          "body": "Varer som er brukt, vasket eller ikke er i original stand kan ikke returneres."
+        }
+      ]
+    },
+    "paymentPolicy": {
+      "effectiveDate": "Gjeldende fra: 2026",
+      "sections": [
+        {
+          "heading": "Godkjente betalingsmetoder",
+          "body": "Vi aksepterer for øyeblikket betaling via Vipps og Zettle by PayPal. Vi jobber med å utvide betalingsalternativene våre over tid."
+        },
+        {
+          "heading": "Når betaling trekkes",
+          "body": "Betaling trekkes i sin helhet ved kassen, før bestillingen din behandles og sendes. Bestillingen bekreftes først etter at betalingen er gjennomført."
+        },
+        {
+          "heading": "Sikkerhet",
+          "body": "All betalingsinformasjon er kryptert og håndteres på en sikker måte. Sanu AS lagrer ikke kort- eller betalingsopplysninger i våre systemer. Vi tar beskyttelsen av din finansielle informasjon på alvor."
+        },
+        {
+          "heading": "Priser",
+          "body": "Alle priser på nettsiden er oppgitt i norske kroner (NOK) og inkluderer MVA der dette gjelder. Sanu AS forbeholder seg retten til å justere priser når som helst uten forhåndsvarsel. Prisen som gjelder for bestillingen din er den prisen som vises ved kassen."
+        },
+        {
+          "heading": "Mislykkede eller avviste betalinger",
+          "body": "Dersom betalingen din avvises, vil bestillingen ikke behandles. Kontroller at betalingsopplysningene er korrekte eller kontakt betalingsleverandøren din. Du er velkommen til å kontakte oss på Sanu.as.no@gmail.com hvis du trenger hjelp."
+        }
+      ]
+    },
+    "termsConditions": {
+      "effectiveDate": "Gjeldende fra: 2026",
+      "sections": [
+        {
+          "heading": "Om oss",
+          "body": "Denne nettsiden eies og drives av Sanu AS, org.nr. 936 706 525, Geitmyrsveien 73D, 0455 Oslo, Norge. Ved å bruke nettsiden vår eller legge inn en bestilling, godtar du disse vilkårene og betingelsene."
+        },
+        {
+          "heading": "Bruk av nettsiden",
+          "body": "Nettsiden vår er ment for personlig og kommersiell bruk. Du samtykker til å ikke misbruke siden, forsøke å få uautorisert tilgang, eller bruke den på en måte som kan skade eller forstyrre tjenestene våre. Vi forbeholder oss retten til å begrense eller avslutte tilgangen til siden etter eget skjønn."
+        },
+        {
+          "heading": "B2B-henvendelser",
+          "body": "Bedrifter og forhandlere som er interessert i å selge Sanu-produkter, er velkomne til å kontakte oss direkte på Sanu.as.no@gmail.com. Alle B2B-bestillinger og avtaler håndteres individuelt og er underlagt separate vilkår avtalt skriftlig."
+        },
+        {
+          "heading": "Personopplysninger og personvern",
+          "body": [
+            "Når du kontakter oss, legger inn en bestilling eller fyller ut et skjema på nettsiden vår, gir du oss personopplysninger som navn, e-postadresse og telefonnummer. Denne informasjonen brukes utelukkende til å behandle bestillingen din, svare på henvendelsen din og forbedre tjenesten vår.",
+            "Vi kan spore aktivitet på nettsiden vår som sider besøkt og interaksjoner for bedre å forstå hvordan siden brukes og for å forbedre brukeropplevelsen. Disse dataene samles inn på aggregert nivå og brukes ikke til å identifisere deg personlig utover det som er nødvendig for ordreoppfyllelse.",
+            "Vi selger eller deler ikke personopplysningene dine med tredjeparter for markedsføringsformål. For fullstendige detaljer om hvordan vi håndterer dataene dine, se vår personvernerklæring."
+          ]
+        },
+        {
+          "heading": "Immaterielle rettigheter",
+          "body": "Alt innhold på denne nettsiden, inkludert tekst, bilder, produktdesign og merkevareaktiva tilhører Sanu AS og kan ikke reproduseres, distribueres eller brukes uten skriftlig forhåndssamtykke fra oss."
+        },
+        {
+          "heading": "Priser og tilgjengelighet",
+          "body": "Sanu AS forbeholder seg retten til å endre priser, produkttilgjengelighet og produktbeskrivelser når som helst uten forhåndsvarsel. Ved prisfeil forbeholder vi oss retten til å kansellere den berørte bestillingen og utstede full refusjon."
+        },
+        {
+          "heading": "Ansvarsbegrensning",
+          "body": "Sanu AS er ikke ansvarlig for indirekte tap eller følgeskader som oppstår fra bruk av produktene eller nettsiden vår, utover det som kreves av norsk forbrukervernlovgivning. Ansvaret vårt er begrenset til verdien av den aktuelle bestillingen."
+        },
+        {
+          "heading": "Gjeldende lov",
+          "body": "Disse vilkårene og betingelsene er underlagt norsk lov. Eventuelle tvister skal behandles av norske domstoler."
+        },
+        {
+          "heading": "Endringer i vilkårene",
+          "body": "Vi kan oppdatere disse vilkårene fra tid til annen. Den gjeldende versjonen vil alltid være tilgjengelig på nettsiden vår. Fortsatt bruk av siden etter en oppdatering innebærer at du aksepterer de reviderte vilkårene."
+        },
+        {
+          "heading": "Kontakt",
+          "body": "For spørsmål om disse vilkårene, kontakt oss på Sanu.as.no@gmail.com."
+        }
+      ]
+    }
+  },
+  "brandStrip": {
+    "story": {
+      "title": "Vår historie",
+      "body": "Hvert kosedyr bærer ånden fra hjemlandet vårt fra håndvevde tekstiler til etisk hentede materialer. Vi blander tradisjon med moderne design.",
+      "cta": "Les vår historie"
+    },
+    "ourCraft": {
+      "title": "Våre partnere",
+      "body": "",
+      "cta": "Les mer"
+    },
+    "promise": {
+      "title": "Vårt løfte",
+      "body": "100 % naturlig bomull. Ingen mikroplast. CE-sertifisert trygt for barn fra fødselen av.",
+      "cta": "Les vårt løfte"
+    }
+  },
+  "about": {
+    "back": "Tilbake",
+    "story": {
+      "seoTitle": "Vår historie — Sanu miljøvennlige kosedyr",
+      "title": "Vår historie",
+      "lead": "",
+      "p1": "",
+      "p2": ""
+    },
+"ourCraft": {
+      "seoTitle": "Våre partnere | Sanu",
+      "title": "Våre partnere",
+      "lead": "Vi er et lite norsk selskap som samarbeider direkte med produsenter i Katmandu i Nepal, sertifisert av World Fair Trade Organization. Alle produktene og dyrene våre er håndlaget i 100 prosent bomull. De er fri for mikroplast, polyester og skadelige kjemikalier. Hvert Sanu-dyr er trygt for barn fra 0 år – både for biting, kos og lek!"
+    },
+    "promise": {
+      "seoTitle": "Vårt løfte trygt for barnet ditt. Ærlig om hvordan.",
+      "title": "Vårt løfte",
+      "lead": "Trygt for barnet ditt. Ærlig om hvordan. Hvert Sanu-dyr er laget helt av naturlig bomull og CE-sertifisert etter den europeiske standarden for sikkerhet i barneprodukter.",
+      "p1": "",
+      "p2": ""
+    }
+  },
+  "ourCraftTimeline": {
+    "sectionLabel": "Våre partnere",
+    "title": "Slik lages bamsene!",
+    "subtitle": "",
+    "intro": "Lær mer om produksjonsprosessen ledet av WSDO nedenfor, de som skaper vår «fantasy»-forbindelse. Sana Hastakala følger et lignende produksjonsoppsett.",
+    "stepLabel": "Steg {{n}}",
+    "partner": {
+      "title": "Vår partner",
+      "p1": "Hvert Sanu-dyr er håndlaget av kvinnene i Women's Skills Development Organisation (WSDO & Sana Hastakala) i Katmandu, Nepal. WSDO & Sana Hastakala er Fair Trade og derfor er du også sikker på at du kjøper et etisk laget produkt.",
+      "p2": "Kvinnene jobber under trygge og verdige forhold, mottar rettferdig lønn og har tilgang til kontinuerlig kompetanseutvikling."
+    },
+    "partnership": {
+      "title": "Direkte handel",
+      "p1": "Vi jobber direkte med to produsenter: Women's Skills and Development Organization og Sana Hastakala. Ingen mellomledd og ingen avstand mellom oss og menneskene som lager produktene våre. Sanus drifts- og logistikk ansvarlig, Shija, besøker produsentene jevnlig, holder løpende kontakt med håndverkskvinnene og sørger for at hver bestilling Sanu legger inn, er en vi kan stå helhjertet inne for.",
+      "p2": "WSDO og Sana Hastakala sørger for at kvinnene som jobber hos dem får utviklet ferdighetene sine gjennom håndverk. Fairtrade betyr at du kan være trygg på sikre og pålitelige arbeidsforhold.",
+      "p3": "Hver leke er håndlaget – men vær trygg: sømmene våre er solide og tåler røff lek! Alle dyr er unike, og det ser vi på som en kvalitet, ikke en feil. Det er kjennetegnet på noe som er ekte håndlaget. Dette står i kontrast til industriframstilte kosedyr som lages i store kvanta og av billige stoffer."
+    },
+    "why": {
+      "title": "Hva betyr det i praksis?",
+      "p1": "Fairtrade er ikke et markedsføringsvalg for oss. Det er et grunnleggende krav. Vi mener at de som lager leker til barn, fortjener den samme verdigheten og omsorgen som vi ønsker at lekene skal representere.",
+      "p2": "Når du kjøper et Sanu-dyr, støtter du direkte levebrødet til dyktige kvinner i Nepal, investerer i en leverandørkjede som er transparent og etisk, og velger en produksjonsmodell som respekterer både mennesker og miljø.",
+      "p3": "Lekene våre er CE-merket og tilfredsstiller leketøyforskriften. Det betyr at hvert Sanu-dyr er vurdert opp mot strenge krav for de aller yngste: ingen løse deler, ingen skarpe kanter, ingen skadelige stoffer, ingen kvelningsfare. Trygghet for oss er et sentralt designprinsipp."
+    },
+    "steps": {
+      "cotton": {
+        "title": "100 % naturlig bomull",
+        "body": "Det hele starter med å kilde rent bomullsgarn til å lage stoffene. Ingen polyester, ingen syntetiske fibre, ingen mikroplast. Et materiale mennesker har brukt trygt i tusenvis av år."
+      },
+      "cut": {
+        "title": "Håndskåret",
+        "body": "Mønstrene til dyrene tegnes og skjæres for hånd ved WSDO-fabrikken i Pokhara. Hvert dyr begynner med en stødig hånd og et erfarent øye."
+      },
+      "stitch": {
+        "title": "Håndsydd",
+        "body": "Kvinnene former deretter dyret, fyller det med 100 % bomullsfyll og syr hvert eneste dyr. Alle kvinnene får rettferdig lønn og utvikler og forbedrer håndverksferdighetene sine kontinuerlig. Til slutt ber vi WSDO om hjelp til å sy vår egen Sanu-etikett på hvert dyr."
+      },
+      "finish": {
+        "title": "Ferdigstilt ett etter ett",
+        "body": "Hvert dyr er håndferdigstilt. Ingen to er helt like og vi ser på det som et kjennetegn, ikke en feil. Det er merket etter noe som genuint er laget for hånd."
+      },
+      "ship": {
+        "title": "På vei til deg",
+        "body": "Shija kvalitetssikrer dyrene før de pakkes og sendes fra Katmandu til Norge. Etter det er klare til å klemmes, gis bort og lekes med i mange år!"
+      }
+    }
+  },
+  "ourStoryPage": {
+    "sectionLabel": "Seksjon 1 — Vår historie",
+    "roots": {
+      "eyebrow": "Historien bak Sanu",
+      "title": "Et norsk merke med himalayanske røtter",
+      "body": "De fleste kosedyr i butikken er laget av polyester og syntetisk fyll. De frigjør mikroplast hver gang de suttes eller tygges på. Sanu lager håndlagde kosedyr i Nepal i 100 % bomull, frie for farlige kjemikalier og mikroplast. Sanu betyr «den lille» på nepali. Våre dyr er laget av kvinner som kan håndverket sitt og bryr seg om hvert eneste sluttprodukt. Våre produkter er ikke masseprodusert. Barna får et kosedyr som varer — og som er helt trygge enten til lek, soving eller med på tur.",
+      "imageAlt": "Tåkete Himalaya-fjell i gyllen kveldssol"
+    },
+    "began": {
+      "title": "Slik startet det",
+      "p1": "Nikita bodde og jobbet tre år i Katmandu. Hver gang hun reiste hjem til Norge, hadde hun med seg kosedyr i bagasjen – fargerike, mykere og helt annerledes enn dem hun fant i butikkene hjemme.",
+      "p2": "Vennene hennes ville vite hvor de kunne kjøpe dem, og hvorfor ingen solgte noe lignende i Norge. Det ble starten på Sanu.",
+      "p3": ""
+    },
+    "founders": {
+      "eyebrow": "Grunnlegger og drift",
+      "title": "Nikita og Shija",
+      "intro": "Nikita er grunnleggeren av Sanu. Shija leder driften fra Kathmandu.",
+      "body": "",
+      "nikita": {
+        "name": "Nikita",
+        "role": "Grunnlegger, Norge",
+        "bio": "",
+        "imageAlt": "Portrett av Sanus grunnlegger Nikita"
+      },
+      "shija": {
+        "name": "Shija",
+        "role": "Drift, Katmandu",
+        "bio": "",
+        "imageAlt": "Portrett av Shija, Sanus driftsansvarlig i Katmandu"
+      }
+    },
+    "quote": {
+      "text": "“Sanu betyr den lille. Alle beslutninger vi tar, tar vi med den lille i tankene.”",
+      "author": "Nikita, grunnlegger"
+    },
+    "partnership": {
+      "eyebrow": "Bygget for å vare — som merke og som leke",
+      "title": "Bygget for å vare — som merke og som leke",
+      "p1": "I 2025 grunnla Nikita Sanu og tok med Shija ombord for å lede driften fra Katmandu. Shija er Sanus daglige leder fra Nepal-siden og jobber tett og direkte med produsentene våre, besøker dem jevnlig og sikrer at håndverket, arbeidsforholdene og kvaliteten gjenspeiler det Sanu står for.",
+      "p2": "Sanu er strukturert som en reell tverrkulturell virksomhet, forankret i Norge, etisk produsert i Nepal, og bygget på et partnerskap som tar begge sider på alvor. Vi er et merke med et langsiktig engasjement for å endre hva en bamse kan og bør være.",
+      "p3": "\"Sanu\" betyr den lille. Alle beslutninger vi tar, tar vi med den lille i tankene.",
+      "imageAlt": "Sanu-teamet jobber sammen med håndverkere i Katmandu"
+    }
+  },
+  "ourPromisePage": {
+    "problem": {
+      "eyebrow": "Problemet med konvensjonelle kosedyr",
+      "title": "De fleste kosedyr i dag gjør stille skade.",
+      "p1": "De fleste kosedyr som selges i dag er laget av polyester et plastbasert materiale som frigjør mikroplastfibre ved hver vask, hvert klem og hvert lekeøyeblikk. Disse partiklene er usynlige. De hoper seg opp. Og de ender opp i kroppen til barna våre og i miljøet vårt.",
+      "p2": "Vi startet Sanu fordi vi mente dette var uakseptabelt og fordi vi visste at det fantes en bedre måte.",
+      "imageAlt": "En håndverker som arbeider med et Sanu-dyr"
+    },
+    "cotton": {
+      "eyebrow": "100 % naturlig bomull. Ingenting annet.",
+      "title": "Stoffet, fyllet og ferdigstillingen.",
+      "p1": "Hvert Sanu-dyr er laget helt av naturlig bomull stoffet, fyllet og ferdigstillingen. Ingen polyester. Ingen syntetiske fibre. Ingen kjemisk behandling. Ingen mikroplast.",
+      "p2": "Bomull er et materiale mennesker har brukt trygt i tusenvis av år. Det er mykt, pustende, vaskbart og skånsomt mot hud, mot barns immunsystemer under utvikling og mot planeten. Det er også biologisk nedbrytbart, noe som betyr at når et Sanu-dyr har levd sitt fulle liv, forblir det ikke i en søppelfylling i hundrevis av år.",
+      "imageAlt": "Naturlig bomull klargjøres"
+    },
+    "certified": {
+      "eyebrow": "Sertifisert trygt fra første stund",
+      "title": "Designet for de yngste hendene.",
+      "p1": "Lekene våre er CE-sertifiserte den europeiske standarden for sikkerhet i barneprodukter. Det betyr at hvert Sanu-dyr er vurdert mot strenge krav for de yngste brukerne: ingen løse deler, ingen skarpe kanter, ingen skadelige stoffer, ingen kvelningsfare. Trygt for barn fra fødsel og oppover.",
+      "p2": "Vi behandler ikke sikkerhet som et avkrysningsfelt. Vi behandler det som et designprinsipp. Hvert materiale, hver søm og hver detalj i et Sanu-dyr eksisterer fordi det er riktig for barnet som holder det og riktig for verden det barnet skal vokse opp i.",
+      "imageAlt": "Fairtrade-sertifisert verksted i Katmandu"
+    },
+    "closing": {
+      "text": "“En leke som er trygg for barnet ditt bør også være trygg for planeten. Hos Sanu nekter vi å skille de to.”"
+    }
+  },
+  "productsPage": {
+    "seoTitle": "Alle produkter — Sanu kosedyr fra Nepal",
+    "seoDescription": "Utforsk alle Sanu-kosedyr: håndlagde i 100 % bomull, frie for mikroplast.",
+    "title": "Alle produkter",
+    "subtitle": "Utforsk hele samlingen av håndlagde kosedyr fra Nepal.",
+    "back": "Tilbake",
+    "totalCount_one": "{{count}} produkt",
+    "totalCount_other": "{{count}} produkter",
+    "noAnimalTitle": "Ingen dyr her ennå…",
+    "noAnimalBody": "De små våre er ute på eventyr i Himalaya. Kom tilbake snart!",
+    "emptyTitle": "Ingen dyr her ennå",
+    "emptyBody": "De små våre er ute på eventyr i Himalaya. Kom tilbake snart!"
+  },
+  "newsletterPopup": {
+    "title": "Få 10% rabatt på din første bestilling",
+    "description": "Registrer deg i dag og få 10% rabatt på ditt første kjøp.",
+    "close": "Lukk",
+    "noThanks": "Nei takk"
+  },
+  "newsletter": {
+    "subscribed": "Takk! Du er nå påmeldt nyhetsbrevet",
+    "submitting": "Melder på…",
+    "invalidEmail": "Skriv inn en gyldig e-postadresse",
+    "error": "Noe gikk galt. Prøv igjen senere."
+  },
+  "contact": {
+    "title": "Kontakt oss",
+    "intro": "Har du spørsmål, tilbakemeldinger eller bare vil si hei? Vi hører gjerne fra deg!",
+    "name": "Navn",
+    "namePlaceholder": "Ditt navn",
+    "email": "E-post",
+    "emailPlaceholder": "din@epost.no",
+    "message": "Melding",
+    "messagePlaceholder": "Skriv meldingen din her...",
+    "send": "Send melding",
+    "sending": "Sender…",
+    "success": "Takk for meldingen! Vi svarer så raskt vi kan",
+    "error": "Noe gikk galt. Prøv igjen eller send oss en e-post direkte.",
+    "infoTitle": "Kontaktinfo",
+    "validation": {
+      "nameRequired": "Navn er påkrevd",
+      "nameMax": "Maks 100 tegn",
+      "emailInvalid": "Ugyldig e-postadresse",
+      "emailMax": "Maks 255 tegn",
+      "messageRequired": "Melding er påkrevd",
+      "messageMax": "Maks 2000 tegn"
+    }
+  },
+  "auth": {
+    "signIn": "Logg inn",
+    "signUp": "Opprett konto",
+    "title": "Logg inn eller opprett konto",
+    "subtitle": "Spar leveringsdetaljene dine og se kjøpshistorikk. Helt valgfritt.",
+    "email": "E-post",
+    "password": "Passord",
+    "showPassword": "Vis passord",
+    "hidePassword": "Skjul passord",
+    "fullName": "Navn",
+    "phone": "Telefon",
+    "signInFailed": "Kunne ikke logge inn",
+    "signedIn": "Innlogget",
+    "passwordTooShort": "Passordet må være minst 6 tegn",
+    "signedUp": "Konto opprettet",
+    "confirmEmailToFinish": "Konto opprettet. Sjekk e-posten din for å fullføre registreringen.",
+    "signUpFailed": "Kunne ikke opprette konto",
+    "signUpFailedWithReason": "Kunne ikke opprette konto: {{reason}}",
+    "continueAsGuest": "Fortsett som gjest",
+    "account": "Min konto",
+    "myAccount": "Min konto",
+    "signOut": "Logg ut",
+    "forgotPassword": "Glemt passord?",
+    "forgotPasswordHelp": "Skriv inn e-postadressen din, så sender vi deg en lenke for å nullstille passordet.",
+    "sendResetLink": "Send nullstillingslenke",
+    "backToSignIn": "Tilbake til innlogging",
+    "resetEmailSent": "Hvis kontoen finnes, har vi sendt en e-post med instruksjoner.",
+    "resetPasswordTitle": "Nullstill passord",
+    "resetPasswordSubtitle": "Velg et nytt passord for kontoen din.",
+    "newPassword": "Nytt passord",
+    "confirmPassword": "Bekreft passord",
+    "updatePassword": "Oppdater passord",
+    "passwordUpdated": "Passordet er oppdatert",
+    "verifyingLink": "Verifiserer lenken …",
+    "termsLabel": "Ved å registrere deg godtar du våre vilkår og betingelser.",
+    "errors": {
+      "generic": "Noe gikk galt. Prøv igjen.",
+      "invalidCredentials": "Feil e-post eller passord.",
+      "emailNotConfirmed": "Bekreft e-posten din før du logger inn.",
+      "userExists": "En konto med denne e-posten finnes allerede. Logg inn i stedet.",
+      "rateLimit": "For mange forsøk. Vent litt og prøv igjen.",
+      "weakPassword": "Passordet er for svakt. Bruk minst 6 tegn.",
+      "pwnedPassword": "Dette passordet er funnet i en datalekkasje. Velg et annet.",
+      "invalidEmail": "Ugyldig e-postadresse.",
+      "network": "Nettverksfeil. Sjekk forbindelsen og prøv igjen.",
+      "emailRequired": "Skriv inn e-postadressen din.",
+      "passwordMismatch": "Passordene matcher ikke.",
+      "termsRequired": "Du må godta vilkårene for å fortsette."
+    }
+  },
+  "emailVerified": {
+    "seoTitle": "E-post bekreftet | Sanu",
+    "title": "E-posten din er bekreftet",
+    "subtitle": "Takk! Du kan nå handle hos Sanu.",
+    "cta": "Gå til Sanu.no"
+  },
+  "account": {
+    "seoTitle": "Min konto | Sanu",
+    "seoDescription": "Min konto og kjøpshistorikk.",
+    "title": "Min konto",
+    "profile": "Profil",
+    "orders": "Kjøpshistorikk",
+    "noOrders": "Ingen bestillinger ennå.",
+    "save": "Lagre",
+    "saved": "Lagret",
+    "saveFailed": "Kunne ikke lagre",
+    "productFallback": "Produkt"
+  },
+  "checkout": {
+    "back": "Tilbake",
+    "title": "Kassen",
+    "deliveryMethod": "Levering",
+    "contactInfo": "Kontaktinformasjon",
+    "emailLabel": "E-post",
+    "emailPlaceholder": "ola@eksempel.no",
+    "emailHelp": "Vi sender ordrebekreftelse hit.",
+    "shippingAddress": "Leveringsadresse",
+    "pickupHeading": "Hent orderen selv (gratis)\nv/ Vulkan eller Løren",
+    "pickupBody": "Velg hentested nedenfor:",
+    "yourDetails": "Dine opplysninger",
+    "pickupLocation": "Hentested",
+    "pickupAvailability": "",
+    "openingHours": "Åpningstider",
+    "choosePickupOption": "Velg hentealternativ",
+    "selectPickupLocation": "Velg et hentested.",
+    "billingAddress": "Faktura-adresse",
+    "billingSame": "Samme som leveringsadresse",
+    "gift": "Gave",
+    "promo": "Rabattkode",
+    "summary": "Ordresammendrag",
+    "totalLabel": "Totalt",
+    "paymentMethod": "Betalingsmåte",
+    "stripePayment": "Kort",
+    "stripePaymentDescription": "Betal sikkert med kort.",
+    "vippsPayment": "Vipps",
+    "vippsPaymentDescription": "Betal med Vipps.",
+    "payWithVipps": "Betal med Vipps",
+    "payNow": "Betal nå",
+    "processing": "Behandler…",
+    "termsNote": "Ved å bestille godtar du våre vilkår.",
+    "fillRequired": "Vennligst fyll ut alle påkrevde felt",
+    "paymentError": "Noe gikk galt med betalingen. Prøv igjen.",
+    "emptyCart": "Handlekurven er tom",
+    "emptyCartBody": "Legg til noen kosedyr før du går til kassen.",
+    "stockChecking": "Sjekker tilgjengelighet. Vent litt.",
+    "stockCheckFailed": "Vi kunne ikke sjekke lagerstatus. Prøv igjen.",
+    "unavailableCartTitle": "Noen varer er ikke lenger tilgjengelige",
+    "unavailableCartBody": "Et produkt i handlekurven er utsolgt, eller tilgjengelig antall har endret seg. Fjern varen før du fortsetter til kassen.",
+    "unavailableCartToast": "Fjern utsolgte varer før du går til kassen.",
+    "itemSoldOut": "Denne varen er utsolgt.",
+    "itemStockChanged": "Bare {{count}} igjen, men handlekurven har {{quantity}}.",
+    "removeItem": "Fjern",
+    "backToShop": "Tilbake til butikken",
+    "validation": {
+      "nameMin": "Navn må ha minst 2 tegn",
+      "phoneInvalid": "Ugyldig telefonnummer (8 siffer)",
+      "addressMin": "Adresse må ha minst 3 tegn",
+      "streetMin": "Gateadresse må ha minst 2 tegn",
+      "streetNumberRequired": "Gatenummer er påkrevd",
+      "zipInvalid": "Postnummer må være 4 siffer",
+      "cityMin": "By må ha minst 2 tegn",
+      "emailInvalid": "Ugyldig e-postadresse"
+    }
+  },
+  "delivery": {
+    "delivery": "Frakt",
+    "deliveryDescription": "Vi sender med Posten/Bring",
+    "pickup": "Hent orderen selv (gratis)\nv/ Vulkan eller Løren",
+    "pickupDescription": ""
+  },
+  "address": {
+    "country": "Land",
+    "countryName": "Norge",
+    "fullName": "Fullt navn",
+    "fullNamePlaceholder": "Ola Nordmann",
+    "phone": "Telefonnummer",
+    "phonePlaceholder": "12345678",
+    "zip": "Postnummer",
+    "zipPlaceholder": "0123",
+    "city": "By",
+    "cityPlaceholder": "Oslo",
+    "street": "Gateadresse",
+    "streetPlaceholder": "Storgata",
+    "streetNumber": "Gatenummer",
+    "streetNumberPlaceholder": "1B",
+    "invalidZip": "Ugyldig norsk postnummer",
+    "lookupError": "Kunne ikke slå opp postnummer. Prøv igjen."
+  },
+  "giftOption": {
+    "label": "Dette er en gave",
+    "description": "Vi pakker den fint inn med en personlig hilsen.",
+    "fee": "+20 kr",
+    "messageLabel": "Gavemelding (valgfritt)",
+    "messagePlaceholder": "Skriv en personlig hilsen…"
+  },
+  "promo": {
+    "placeholder": "Skriv inn rabattkode",
+    "apply": "Bruk",
+    "invalid": "Ugyldig rabattkode",
+    "applied": "Rabattkoden \"{{code}}\" ble brukt",
+    "percentOff": "{{value}}% avslag",
+    "fixedOff": "{{value}} kr avslag"
+  },
+  "summary": {
+    "subtotal": "Delsum",
+    "discount": "Rabatt",
+    "giftWrap": "Gaveinnpakning",
+    "shipping": "Frakt",
+    "free": "Gratis",
+    "total": "Totalt",
+    "quantity": "Antall: {{count}}"
+  },
+  "orderSuccess": {
+    "verifying": "Bekrefter betaling...",
+    "verifyingHelp": "Dette kan ta noen sekunder.",
+    "thanks": "Takk for bestillingen!",
+    "thanksBody": "Betalingen er mottatt! Vi sender deg en bekreftelse på e-post.",
+    "orderNumber": "Ordrenummer:",
+    "backToShop": "Tilbake til butikken",
+    "invalidLink": "Ugyldig lenke",
+    "invalidLinkBody": "Denne siden krever et gyldig ordrenummer. Sjekk e-posten din for ordrebekreftelse.",
+    "couldNotVerify": "Kunne ikke bekrefte betalingen",
+    "couldNotVerifyBody": "Det kan ta litt tid å behandle betalingen. Prøv igjen om et øyeblikk, eller kontakt oss på",
+    "tryAgain": "Prøv igjen",
+    "toShop": "Til butikken"
+  },
+  "notFound": { 
+    "title": "404",
+    "message": "Oops! Siden finnes ikke",
+    "back": "Tilbake til forsiden"
+  },
+  "admin": {
+    "seo": {
+      "title": "Admin-panel | Sanu",
+      "description": "Administrasjonspanel for Sanu."
+    },
+    "tabs": {
+      "orders": "Bestillinger",
+      "products": "Produkter",
+      "collections": "Samlinger",
+      "storefront": "Forside",
+      "pickup": "Henting",
+      "inventory": "Varelager",
+      "archive": "Arkiv",
+      "waitlist": "Venteliste",
+      "messages": "Meldinger",
+      "newsletter": "Nyhetsbrev",
+      "promo": "Rabattkoder",
+      "customers": "Kunder",
+      "pageSettings": "Sideinnstillinger"
+    },
+    "status": {
+      "pending": "Avventer betaling",
+      "payment_review": "Betaling til vurdering",
+      "paid": "Betalt",
+      "shipped": "Sendt",
+      "refunded": "Refundert",
+      "archived": "Arkivert"
+    },
+    "orders": {
+      "loadFailed": "Kunne ikke hente bestillinger",
+      "updateFailed": "Kunne ikke oppdatere status",
+      "statusUpdated": "Status oppdatert til \"{{status}}\"",
+      "refundFailed": "Kunne ikke refundere Vipps-betaling",
+      "refundSucceeded": "Vipps-betaling refundert",
+      "shipmentEmailSent": "Sendings-e-post sendt til {{email}}",
+      "shipmentEmailFailed": "Status ble oppdatert, men sendings-e-posten kunne ikke sendes",
+      "packingSlipPopupBlocked": "Kunne ikke åpne pakkeseddel. Sjekk at popup-vinduer er tillatt.",
+      "noActive": "Ingen aktive bestillinger.",
+      "noArchived": "Ingen arkiverte bestillinger.",
+      "all": "Alle",
+      "allOrders": "Alle bestillinger",
+      "archivedOrders": "Arkiverte bestillinger",
+      "date": "Dato",
+      "customer": "Kunde",
+      "contact": "Kontakt",
+      "email": "E-post",
+      "products": "Produkter",
+      "total": "Total",
+      "status": "Status",
+      "actions": "Handlinger",
+      "gift": "Gave",
+      "receipt": "Kvittering",
+      "packingSlip": "Pakkeseddel",
+      "archive": "Arkiver",
+      "restore": "Gjenopprett",
+      "delete": "Slett",
+      "deleteFailed": "Kunne ikke slette ordren",
+      "deleted": "Ordre slettet"
+    },
+    "confirm": {
+      "refundTitle": "Marker som refundert?",
+      "archiveTitle": "Arkiver ordre?",
+      "restoreTitle": "Gjenopprett ordre?",
+      "shippedTitle": "Marker som sendt?",
+      "deleteTitle": "Slette arkivert ordre?",
+      "refundDescription": "For Vipps-ordrer refunderes betalingen først. For andre ordrer må betalingen være refundert før ordren markeres som refundert.",
+      "archiveDescription": "Ordren flyttes til arkivet. Du kan gjenopprette den senere.",
+      "restoreDescription": "Ordren gjenopprettes til status «Betalt».",
+      "shippedDescription": "Dette markerer ordren som sendt og sender kunden en e-post om at ordren er sendt.",
+      "deleteDescription": "Dette sletter den arkiverte ordren og ordrelinjene permanent. Bruk dette kun for test- eller duplikatposter.",
+      "refundAction": "Ja, marker som refundert",
+      "archiveAction": "Ja, arkiver",
+      "restoreAction": "Ja, gjenopprett",
+      "shippedAction": "Ja, marker som sendt",
+      "deleteAction": "Ja, slett"
+    },
+    "receipt": {
+      "print": "Skriv ut / Lagre PDF",
+      "title": "Salgskvittering",
+      "saleNumber": "Ordrenummer:",
+      "orgNumber": "Org.nr:",
+      "saleDate": "Salgsdato",
+      "customer": "Kunde",
+      "deliveryAddress": "Leveringsadresse",
+      "billingAddress": "Fakturaadresse",
+      "pickup": "Hentes hos Sanu",
+      "phone": "Telefon:",
+      "giftOrder": "Gaveordre",
+      "giftWrap": "Gaveinnpakning",
+      "giftMessage": "Gavehilsen",
+      "noGiftMessage": "Ingen gavehilsen",
+      "item": "Vare",
+      "quantity": "Antall",
+      "price": "Pris",
+      "sum": "Sum",
+      "subtotalExVat": "Delsum eks. mva",
+      "vat": "MVA (25%)",
+      "discount": "Rabatt",
+      "shipping": "Frakt",
+      "free": "Gratis",
+      "totalInclVat": "Totalt inkl. mva",
+      "paymentMethod": "Betalingsmåte:",
+      "stripeCard": "Stripe (kort)",
+      "manualOrder": "Manuell ordre",
+      "status": "Status:",
+      "stripeRef": "Stripe ref:",
+      "legalNote": "Denne kvitteringen er et salgsdokument jf. bokføringsloven § 10."
+    },
+    "packingSlip": {
+      "title": "Pakkeseddel",
+      "description": "Pakkeseddel for Sanu-bestilling.",
+      "subtitle": "Følgeseddel for forsendelse",
+      "sender": "Avsender",
+      "recipient": "Mottaker",
+      "phone": "Tlf:",
+      "email": "E-post:",
+      "orderedBy": "Bestilt av:",
+      "contents": "Innhold",
+      "itemSingular": "vare",
+      "itemPlural": "varer",
+      "product": "Produkt",
+      "quantity": "Antall",
+      "price": "Pris",
+      "sum": "Sum",
+      "shipping": "Frakt",
+      "free": "Gratis",
+      "unknown": "Ukjent",
+      "giftOrder": "Gaveordre pakkes inn som gave",
+      "giftMessageForPackage": "Gavehilsen (legges i pakken)",
+      "noGiftMessage": "Ingen gavehilsen oppgitt.",
+      "returnRight": "Angrerett",
+      "returnText": "Du har 14 dagers angrerett fra den dagen du mottar varen, jf. angrerettloven. For å benytte angreretten må du gi oss melding om det innen fristen. Varen må returneres i vesentlig samme stand og mengde. Kontakt oss på {{email}} for å starte en retur.",
+      "thanks": "Takk for handelen!"
+    },
+    "manualOrder": {
+      "button": "Manuell ordre",
+      "title": "Ny manuell ordre",
+      "customerName": "Kundenavn",
+      "email": "E-post",
+      "phone": "Telefon",
+      "address": "Adresse",
+      "zip": "Postnr",
+      "city": "By",
+      "addProduct": "Legg til produkt",
+      "selectProduct": "Velg produkt...",
+      "priceEach": "kr/stk",
+      "createPaid": "Opprett ordre (betalt)",
+      "validationRequired": "Fyll inn kundenavn, e-post og minst ett produkt",
+      "created": "Manuell ordre opprettet kvittering sendes på e-post",
+      "createFailed": "Kunne ikke opprette ordre"
+    },
+    "contact": {
+      "loading": "Laster meldinger…",
+      "title": "Kontaktmeldinger",
+      "unread": "{{count}} ulest",
+      "empty": "Ingen meldinger ennå.",
+      "markRead": "Merk lest",
+      "writeReply": "Skriv svar",
+      "replyTo": "Svar til",
+      "copyText": "Kopier tekst",
+      "copied": "Tekst kopiert til utklippstavlen!",
+      "copiedShort": "Kopiert!",
+      "sendEmail": "Send e-post",
+      "emailSent": "E-post sendt til {{email}}",
+      "emailSendFailed": "Kunne ikke sende kontaktsvar",
+      "emptyReply": "Skriv en melding før du sender",
+      "replyTemplate": "Hei {{name}},\n\nTakk for at du tok kontakt med Sanu Norway.\n\nVi har mottatt meldingen din og svarer deg så raskt vi kan.\n\nVennlig hilsen,\nSanu Norway"
+    },
+    "newsletter": {
+      "titleWithCounts": "Nyhetsbrev ({{active}} aktive / {{total}} totalt)",
+      "loadFailed": "Kunne ikke hente abonnenter",
+      "deleteConfirm": "Slette denne abonnenten?",
+      "deleteFailed": "Kunne ikke slette",
+      "deleted": "Abonnent slettet",
+      "searchPlaceholder": "Søk e-post eller kilde...",
+      "exportCsv": "Eksporter CSV",
+      "loading": "Laster...",
+      "empty": "Ingen abonnenter ennå.",
+      "email": "E-post",
+      "source": "Kilde",
+      "subscribedAt": "Påmeldt",
+      "status": "Status",
+      "active": "Aktiv",
+      "unsubscribed": "Avmeldt",
+      "delete": "Slett"
+    },
+    "stockLog": {
+      "title": "Lagerlogg {{product}}",
+      "empty": "Ingen lagerendringer registrert ennå.",
+      "time": "Tidspunkt",
+      "change": "Endring",
+      "reason": "Årsak"
+    },
+    "waitlist": {
+      "emailTemplate": "Hei!\n\n{{product}} er nå tilgjengelig igjen hos Sanu Norway.\n\nBesøk https://Sanu.no for å se produktet.\n\nVennlig hilsen,\nSanu Norway",
+      "copied": "Tekst kopiert til utklippstavlen!",
+      "copiedShort": "Kopiert!",
+      "copyText": "Kopier tekst",
+      "sendEmail": "Send e-post",
+      "emailSent": "E-post sendt til {{email}}. Be kunden sjekke søppelposten også.",
+      "emailSendFailed": "Kunne ikke sende venteliste-e-post",
+      "markFailed": "Kunne ikke markere som varslet",
+      "markedNotified": "{{email}} markert som varslet",
+      "emailRequiresStock": "E-post kan bare sendes når produktet er på lager.",
+      "moveToWaiting": "Flytt tilbake til venter",
+      "movedToWaiting": "Flyttet tilbake til venter",
+      "moveToWaitingFailed": "Kunne ikke flytte tilbake til venter",
+      "emailTo": "E-post til",
+      "markAsNotified": "Marker som varslet",
+      "loadFailed": "Kunne ikke hente venteliste",
+      "empty": "Ingen på ventelisten ennå.",
+      "stockStatus": "Lagerstatus",
+      "registered": "Registrert",
+      "notified": "Varslet",
+      "waiting": "Venter",
+      "sendNotification": "Send varsling",
+      "writeMessage": "Skriv melding",
+      "readyToNotify": "Klare til varsling",
+      "noneWaiting": "Ingen venter for øyeblikket.",
+      "noneNotified": "Ingen er varslet ennå."
+    },
+    "promo": {
+      "loadFailed": "Kunne ikke hente rabattkoder",
+      "enterCode": "Skriv inn en kode",
+      "valuePositive": "Verdien må være større enn 0",
+      "percentMax": "Prosent kan ikke være over 100",
+      "usageLimitPositive": "Bruksgrense må være et positivt tall",
+      "minOrderNonNegative": "Minimumsbeløp må være 0 eller mer",
+      "codeExists": "Koden finnes allerede",
+      "saveFailed": "Kunne ikke lagre",
+      "added": "Rabattkode \"{{code}}\" lagt til",
+      "updateFailed": "Kunne ikke oppdatere",
+      "deleteConfirm": "Slette rabattkoden \"{{code}}\"?",
+      "deleteFailed": "Kunne ikke slette",
+      "deleted": "Rabattkode slettet",
+      "expiredSuffix": "(utløpt)",
+      "addTitle": "Legg til ny rabattkode",
+      "code": "Kode",
+      "codePlaceholder": "F.eks. LIZO",
+      "type": "Type",
+      "percent": "Prosent (%)",
+      "fixed": "Kroner (kr)",
+      "percentLabel": "Prosent",
+      "fixedLabel": "Kroner",
+      "value": "Verdi",
+      "expiresOptional": "Utløpsdato (valgfritt)",
+      "usageLimitOptional": "Bruksgrense (valgfritt)",
+      "minOrderOptional": "Minimumsbeløp i kr (valgfritt)",
+      "add": "Legg til",
+      "activeCodes": "Aktive rabattkoder",
+      "empty": "Ingen rabattkoder enda.",
+      "usage": "Bruk",
+      "minOrder": "Min. ordre",
+      "expires": "Utløper",
+      "active": "Aktiv",
+      "inactive": "Inaktiv"
+    },
+    "inventory": {
+      "loadFailed": "Kunne ikke hente lagerstatus",
+      "invalidQuantity": "Ugyldig antall",
+      "selectReason": "Velg en årsak for endringen",
+      "updateFailed": "Kunne ikke oppdatere lagerbeholdning",
+      "updated": "Lagerbeholdning oppdatert",
+      "reasons": {
+        "restock": "Varemottak",
+        "correction": "Manuell korrigering",
+        "return": "Retur fra kunde",
+        "damaged": "Skadet/kassert",
+        "other": "Annet"
+      },
+      "edit": "Endre",
+      "comingSoon": "Kommer snart",
+      "lowStockBadge": "Få igjen",
+      "inStock": "På lager",
+      "showLog": "Vis lagerlogg",
+      "outOfStock": "Utsolgt",
+      "lowStock": "Lavt lager (<5)",
+      "stockStatus": "Lagerstatus",
+      "productCount_one": "{{count}} produkt",
+      "productCount_other": "{{count}} produkter",
+      "stock": "Beholdning",
+      "lastUpdated": "Sist oppdatert",
+      "log": "Logg",
+      "variantCount_one": "{{count}} variant",
+      "variantCount_other": "{{count}} varianter",
+      "updateStock": "Oppdater lagerbeholdning",
+      "currentStock": "Nåværende: {{count}} stk",
+      "newQuantity": "Nytt antall",
+      "reason": "Årsak for endring",
+      "selectReasonPlaceholder": "Velg årsak...",
+      "pieces": "stk",
+      "save": "Lagre"
+    },
+    "storefront": {
+      "loadFailed": "Kunne ikke hente forsideinnstillinger",
+      "saveFailed": "Kunne ikke lagre forsideinnstillinger",
+      "saved": "Forsideinnstillinger lagret",
+      "bannerTitle": "Tekst i toppbanner",
+      "introNo": "Intro (norsk)",
+      "introEn": "Intro (engelsk)",
+      "bodyNo": "Hovedtekst (norsk)",
+      "bodyEn": "Hovedtekst (engelsk)",
+      "dealNo": "Tilbudstekst (norsk)",
+      "dealEn": "Tilbudstekst (engelsk)",
+      "featuredTitle": "Fremhevet dyr",
+      "featuredProduct": "Ukens favoritt",
+      "autoFeatured": "Automatisk fallback",
+      "featuredHelp": "Brukes i hero-seksjonen på forsiden. Hvis feltet er tomt, vises første tilgjengelige babyprodukt.",
+      "bestsellerTitle": "Automatisk mest solgt",
+      "bestsellerHelp": "Databasen kan oppdatere mest-solgt-flagg fra betalte og sendte salg i inneværende måned.",
+      "refreshBestsellers": "Oppdater nå",
+      "bestsellerRefreshFailed": "Kunne ikke oppdatere mest solgt",
+      "bestsellerRefreshed": "Mest solgt oppdatert fra {{count}} produktsalg",
+      "save": "Lagre forside"
+    },
+    "pickupLocations": {
+      "title": "Hentesteder",
+      "help": "Legg til og administrer stedene kundene kan velge i kassen.",
+      "empty": "Ingen hentesteder ennå. Legg til ett for å aktivere henting i butikk i kassen.",
+      "name": "Butikknavn",
+      "address": "Adresse",
+      "postalCode": "Postnummer",
+      "city": "By",
+      "country": "Land",
+      "openingHours": "Åpningstider",
+      "openingHoursPlaceholder": "f.eks. man-fre 10:00-18:00",
+      "active": "Aktiv",
+      "add": "Legg til hentested",
+      "edit": "Rediger hentested",
+      "save": "Lagre hentested",
+      "cancel": "Avbryt",
+      "required": "Butikknavn, adresse, postnummer og by er påkrevd.",
+      "added": "Hentested lagt til.",
+      "updated": "Hentested oppdatert",
+      "loadFailed": "Kunne ikke hente hentesteder.",
+      "saveFailed": "Kunne ikke lagre hentested.",
+      "delete": "Slett hentested",
+      "deleteFailed": "Kunne ikke slette hentested."
+    },
+    "product": {
+      "loadFailed": "Kunne ikke hente produkter",
+      "namePriceRequired": "Navn og pris er påkrevd",
+      "updated": "Produkt oppdatert",
+      "imageRequired": "Bilde er påkrevd for nye produkter",
+      "created": "Produkt opprettet",
+      "genericError": "Noe gikk galt",
+      "deleteFailed": "Kunne ikke slette produktet",
+      "deleted": "Produkt slettet",
+      "duplicated": "Produkt duplisert husk å endre farge og laste opp nytt bilde",
+      "newProduct": "Nytt produkt",
+      "image": "Bilde",
+      "name": "Navn",
+      "category": "Kategori",
+      "published": "Publisert",
+      "hidden": "Skjult",
+      "edit": "Rediger",
+      "duplicate": "Dupliser",
+      "confirm": "Bekreft",
+      "categoryBaby": "Baby",
+      "categoryDog": "Hund",
+      "editProduct": "Rediger produkt",
+      "family": "Produktfamilie",
+      "familyPlaceholder": "F.eks. Ellie Elefanten",
+      "chooseExisting": "Velg eksisterende",
+      "chooseFamily": "Velg produktfamilie",
+      "newFamily": "+ Ny",
+      "familyHelp": "Produkter med samme familie grupperes som fargevarianter",
+      "namePlaceholder": "F.eks. Ellie Elefanten - Blå",
+      "shortDescription": "Kort beskrivelse",
+      "shortDescriptionPlaceholder": "Kort tekst for produktkortet",
+      "longDescription": "Lang beskrivelse",
+      "longDescriptionPlaceholder": "Detaljert produktbeskrivelse",
+      "priceKr": "Pris (kr)",
+      "collection": "Kolleksjon",
+      "color": "Farge",
+      "colorPlaceholder": "F.eks. Fiolett, Blå, Rosa",
+      "colorEnPlaceholder": "E.g. Purple, Blue, Pink",
+      "colorEnHelp": "Engelsk fargenavn vises når brukeren har valgt engelsk.",
+      "preview": "Forhåndsvisning: {{color}}",
+      "none": "ingen",
+      "colorHelp": "Brukes som fargeprikk på forsiden. Norske fargenavn eller hex-kode (#9B59B6).",
+      "saveChanges": "Lagre endringer",
+      "createProduct": "Opprett produkt"
+    },
+    "collections": {
+      "title": "Samlinger",
+      "newCollection": "Ny samling",
+      "loadFailed": "Kunne ikke laste samlinger",
+      "nameRequired": "Norsk navn er påkrevd",
+      "invalidSlug": "Ugyldig slug",
+      "updated": "Samling oppdatert",
+      "created": "Samling opprettet",
+      "deleted": "Samling slettet",
+      "protectedCantDelete": "Beskyttede samlinger kan ikke slettes",
+      "deleteConfirm": "Slette samling \"{{label}}\"? Produkter i denne samlingen må flyttes først.",
+      "icon": "Ikon",
+      "nameNo": "Navn (NO)",
+      "nameEn": "Navn (EN)",
+      "slug": "Slug",
+      "sortOrder": "Rekkefølge",
+      "actions": "Handlinger",
+      "systemProtected": "Systembeskyttet",
+      "edit": "Rediger samling",
+      "fieldNameNo": "Navn (Norsk)",
+      "fieldNameEn": "Navn (Engelsk)",
+      "protectedHint": "(beskyttet)",
+      "slugAutoPlaceholder": "auto-generert fra navn",
+      "iconHelp": "Ikon (Lucide-navn, f.eks. TreePalm, Snowflake, Package)",
+      "sortLabel": "Sorteringsrekkefølge",
+      "save": "Lagre",
+      "cancel": "Avbryt",
+      "tooltipProtected": "Beskyttet",
+      "tooltipDelete": "Slett"
+    },
+    "customers": {
+      "title": "Kunder",
+      "empty": "Ingen registrerte kunder ennå.",
+      "exportCsv": "Eksporter CSV",
+      "name": "Navn",
+      "email": "E-post",
+      "phone": "Telefon",
+      "joined": "Registrert",
+      "orders": "Bestillinger",
+      "spend": "Sum",
+      "view": "Vis",
+      "cart": "Aktiv handlekurv",
+      "cartEmpty": "Tom.",
+      "cartTotal": "Sum",
+      "updated": "Oppdatert",
+      "orderHistory": "Bestillinger",
+      "noOrders": "Ingen bestillinger.",
+      "delete": "Slett konto",
+      "deleteTitle": "Slette kundekonto?",
+      "deleteDescription": "Dette sletter innloggingskontoen, profilen, aktiv handlekurv og admin-økter for {{name}}. Eksisterende ordre beholdes for historikk og regnskap.",
+      "deleteAction": "Ja, slett konto",
+      "deleteFailed": "Kunne ikke slette kundekontoen",
+      "deleted": "Kundekonto slettet"
+    },
+    "common": {
+      "back": "Tilbake",
+      "cancel": "Avbryt",
+      "logout": "Logg ut",
+      "close": "Lukk",
+      "print": "Skriv ut",
+      "actions": "Handlinger"
+    }
+  },
+  "adminAuth": {
+    "title": "Admin-innlogging",
+    "seoTitle": "Administrator innlogging | Sanu",
+    "seoDescription": "Innlogging for Sanu-administratorer.",
+    "email": "E-post",
+    "password": "Passord",
+    "login": "Logg inn",
+    "loginFailed": "Innlogging feilet",
+    "notAdmin": "Du har ikke admin-tilgang.",
+    "tooManyRequests": "For mange forsøk. Prøv igjen senere.",
+    "sending": "Sender..."
+  }
+}

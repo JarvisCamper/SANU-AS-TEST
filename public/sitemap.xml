@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://sanu.no/</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://sanu.no/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanu.no/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanu.no/" />
+  </url>
+
+  <url>
+    <loc>https://sanu.no/baby-produkter</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://sanu.no/baby-produkter" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanu.no/baby-produkter?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanu.no/baby-produkter" />
+  </url>
+
+  <url>
+    <loc>https://sanu.no/produkter</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://sanu.no/produkter" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanu.no/produkter?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanu.no/produkter" />
+  </url>
+
+  <url>
+    <loc>https://sanu.no/om-oss/historie</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://sanu.no/om-oss/historie" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanu.no/om-oss/historie?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanu.no/om-oss/historie" />
+  </url>
+
+  <url>
+    <loc>https://sanu.no/om-oss/handverk</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://sanu.no/om-oss/handverk" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanu.no/om-oss/handverk?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanu.no/om-oss/handverk" />
+  </url>
+
+  <url>
+    <loc>https://sanu.no/kontakt</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://sanu.no/kontakt" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sanu.no/kontakt?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sanu.no/kontakt" />
+  </url>
+
+  <url>
+    <loc>https://sanu.no/retningslinjer/frakt</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://sanu.no/retningslinjer/retur</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://sanu.no/retningslinjer/betaling</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://sanu.no/retningslinjer/vilkar</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://sanu.no/produkt/elefanten-lilly-d0665b</loc>
+    <lastmod>2026-06-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanu.no/produkt/elefanten-lilly-multicolor</loc>
+    <lastmod>2026-06-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanu.no/produkt/geiten-nilo-7393b3</loc>
+    <lastmod>2026-06-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanu.no/produkt/geiten-nilo-hvit</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanu.no/produkt/isbjornen-frost-hvit</loc>
+    <lastmod>2026-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanu.no/produkt/sjiraffen-henny-beige</loc>
+    <lastmod>2026-06-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sanu.no/produkt/sjiraffen-henny-bla</loc>
+    <lastmod>2026-06-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

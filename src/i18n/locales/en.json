@@ -1,0 +1,1169 @@
+{
+  "header": {
+    "nav": {
+      "products": "Products",
+      "viewAllProducts": "View all products",
+      "story": "About us",
+      "about": "About us",
+      "partners": "Our Partners",
+      "contact": "Contact",
+      "home": "Home"
+    },
+    "cart": "Cart",
+    "menu": "Menu",
+    "instagramAria": "Follow us on Instagram",
+    "language": "Language"
+  },
+  "sections": {
+    "products": "Our products",
+    "separatorAria": "Section separator: {{label}}"
+  },
+  "hero": {
+    "eyebrow": "100% cotton, 0 microplastic, Handmade in Nepal",
+    "title": "Colorful stuffed animals in 100% cotton. No harmful chemicals. For the little ones.",
+    "tagline": "Småen / Sanu / सानु / Little one",
+    "subtitle": "",
+    "cta": "Explore the animals",
+    "secondaryCta": "Our story",
+    "featuredLabel": "This week's favorite",
+    "topSellerLabel": "This week's top seller",
+    "moreLabel": "More little friends",
+    "viewAll": "See all"
+  },
+  "editorial": {
+    "readMore": "Read more",
+    "showLess": "Show less"
+  },
+  "trustBar": {
+    "microplastic": "Microplastic free",
+    "cotton": "100% cotton",
+    "fairtrade": "Fairtrade made in Nepal",
+    "fairtradeMobile": "Fairtrade"
+  },
+  "welcomeBanner": {
+    "intro": "Welcome to Sanu's world!",
+    "body": "FREE SHIPPING when you buy three or more animals. HOME DELIVERY across Norway",
+    "deal": "Just 999 kr for 3 animals",
+    "close": "Close"
+  },
+  "cookies": {
+    "text": "We use cookies to support essential site functions, improve your experience, and analyze how our services are used. By clicking Accept, you agree to our use of cookies and confirm you accept our <termsLink>Terms & Conditions</termsLink>. We do not sell or disclose your personal data.",
+    "accept": "Accept",
+    "close": "Close"
+  },
+  "products": {
+    "babyTitle": "For children",
+    "dogTitle": "For dogs",
+    "ourAnimals": "Our animals",
+    "soldOut": "Sold out",
+    "outOfStock": "Sold out",
+    "lowStock": "Few left",
+    "bestseller": "Bestseller",
+    "addToCart": "Add to cart",
+    "waitlist": "Waitlist",
+    "prevColor": "Previous color",
+    "nextColor": "Next color",
+    "pickColorTitle": "Choose a color",
+    "pickColorDescription": "This product comes in multiple colors. Choose the color you want to add to your cart.",
+    "variantFallback": "Variant",
+    "color": "Color:",
+    "inStock": "In stock",
+    "shareAria": "Share product",
+    "linkCopied": "Link copied to clipboard",
+    "stockOnly": "You already have the maximum available quantity in your cart.",
+    "stockAvailable": "Available",
+    "available": "Available",
+    "addToCartFull": "Add to cart",
+    "showLess": "Show less",
+    "readMore": "Read more",
+    "outOfStockWithProduct": "{{product}} is sold out.",
+    "stockOnlyWithProduct": "You already have the maximum available quantity for {{product}} in your cart.",
+    "collectionCount_one": "{{count}} product in {{collection}}",
+    "collectionCount_other": "{{count}} products in {{collection}}",
+    "seeAllInCollection": "See all {{count}} products in {{collection}}",
+    "browseCollection": "Browse the {{collection}} collection",
+    "browseAllInCollection": "Browse all in the {{collection}} collection",
+    "showAll": "See all",
+    "comingSoon": "Coming soon",
+    "comingSoonBody": "A new little friend is getting ready.",
+    "moreProductsInCollection_one": "+ {{count}} more product in {{collection}}",
+    "moreProductsInCollection_other": "+ {{count}} more products in {{collection}}"
+  },
+  "waitlistForm": {
+    "title": "Get notified when it's back!",
+    "description": "Enter your email and we'll let you know when {{product}} is back in stock.",
+    "emailPlaceholder": "you@email.com",
+    "submit": "Notify me",
+    "sending": "Sending...",
+    "joined": "You're on the waitlist!",
+    "joinedDescription": "We'll send you an email when {{product}} is back in stock.",
+    "invalidEmail": "Please enter a valid email address",
+    "alreadyOnList": "You're already on the waitlist for this product!",
+    "error": "Something went wrong. Try again.",
+    "success": "You're on the waitlist! We'll let you know. Don't forget to check your spam mail."
+  },
+  "story": {
+    "title": "More than a stuffed animal",
+    "p1": "Did you know that \"Sanu\" means \"the little one\"? We started Sanu because we are passionate about giving children colorful stuffed animals that are both safe to play with and sustainable for the environment.",
+    "p2": "All our animals are handmade from 100% cotton, completely free from microplastics, synthetic materials and harmful chemicals. We work directly with the Women's Skills and Development Organization, a Fairtrade company in Kathmandu, Nepal. The women work under good conditions and get the opportunity to develop new skills.",
+    "p3": "When you choose Sanu you give your child a safe and colorful playmate, support Fairtrade production and pick a sustainable alternative to traditional polyester teddies. We call that a win-win-win.",
+    "imageAlt": "Woman in the workshop in Nepal surrounded by colorful textile rolls"
+  },
+  "quality": {
+    "behindTitle": "The story behind Sanu",
+    "behindP1": "Nikita lived in Nepal for three years and built a close relationship with the country. She fell in love with the colorful surroundings, the warm people and the inclusive atmosphere.",
+    "behindP2": "Over those three years she always brought gifts home to friends and family in Norway, but one gift stood out among friends and their kids. It was colorful, playful and imaginative: small animal toys (teddies) that were also sustainable and ethically produced. Today many toys and teddies are made from polyester, full of chemicals and shedding microplastics. Friends encouraged Nikita to bring an alternative to the market and make these Sanu animals available to more children.",
+    "behindP3": "Then Nikita met Shija in July 2025 in Nepal. Shija immediately shared Nikita's vision and truly loved the idea behind Sanu. She joined to help run Sanu from the Nepal side, working closely with the producers and visiting them several times.",
+    "behindP4": "Today Nikita and Shija work side by side across countries to bring Sanu to families in Norway, sharing toys that are as thoughtful as they are fun.",
+    "trustTitle": "Quality you can trust",
+    "items": {
+      "microplastic": {
+        "title": "Microplastic free",
+        "description": "No synthetic fibers or plastic in the animals. Both the outer fabric and stuffing are made of 100% cotton."
+      },
+      "fairtrade": {
+        "title": "Fairtrade",
+        "description": "The producer, WSDO & Sana Hastakala, is Fairtrade certified. That means you support ethical production and a supply chain you can trust."
+      },
+      "safety": {
+        "title": "Quality and safety",
+        "description": "Designed for babies and children. No loose parts, no harmful substances."
+      }
+    }
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "emptyHeading": "Empty in here!",
+    "emptyBody": "Add a few stuffed animals to get started.",
+    "total": "Total",
+    "checkout": "Go to checkout",
+    "checkoutDisabled": "Update cart first",
+    "itemSoldOut": "Sold out",
+    "unavailableCheckout": "One or more items in your cart are no longer available. Please remove them before checkout.",
+    "freeShipping": "Free shipping"
+  },
+  "addedToCart": {
+    "title": "Added to cart",
+    "description": "{{product}} was added to your cart.",
+    "heading": "Added to your cart!",
+    "quantity": "Quantity: 1",
+    "quantityLabel": "Quantity",
+    "continue": "Continue shopping",
+    "viewCart": "View cart",
+    "checkout": "To checkout"
+  },
+  "footer": {
+    "shortcuts": "Shortcuts",
+    "newsletter": "Newsletter",
+    "newsletterDescription": "Get news about new animals and exclusive offers.",
+    "emailPlaceholder": "you@email.com",
+    "subscribe": "Subscribe",
+    "subscribed": "Thanks! You're now subscribed to the newsletter",
+    "orgNumber": "Org. no.",
+    "rights": "All rights reserved",
+    "explore": "Explore",
+    "policies": "Policies",
+    "orgNumberLabel": "Org. no.",
+    "social": {
+      "instagram": "Follow us on Instagram",
+      "email": "Email us"
+    },
+    "links": {
+      "ourAnimals": "Our animals",
+      "ourStory": "Our story",
+      "ourCraft": "Our Partners",
+      "ourPromise": "Our promise",
+      "contactUs": "Contact us"
+    },
+    "policyLinks": {
+      "shippingPolicy": "Shipping policy",
+      "returnRefundPolicy": "Returns & refunds",
+      "paymentPolicy": "Payment policy",
+      "termsConditions": "Terms & conditions"
+    }
+  },
+  "policies": {
+    "shippingPolicy": {
+      "effectiveDate": "Effective date: 2026",
+      "sections": [
+        {
+          "heading": "Where we ship",
+          "body": "Sanu AS currently ships to addresses within Norway only."
+        },
+        {
+          "heading": "Shipping costs",
+          "body": "Shipping is charged at a flat rate of NOK 69 for orders of 1 or 2 products. Orders of 3 or more products qualify for free shipping."
+        },
+        {
+          "heading": "Delivery time",
+          "body": "Orders are typically delivered within 2-5 business days from the date of dispatch. Delivery times are estimates and may vary depending on your location and circumstances outside our control. We will notify you by email once your order has been dispatched."
+        },
+        {
+          "heading": "Order processing",
+          "body": "Orders are processed and dispatched from Oslo, Norway. We do our best to dispatch orders promptly. During busy periods or holidays, processing times may be slightly longer."
+        },
+        {
+          "heading": "Questions",
+          "body": "If you have any questions about your delivery, please contact us at Sanu.as.no@gmail.com"
+        }
+      ]
+    },
+    "returnRefundPolicy": {
+      "effectiveDate": "Effective date: 2026",
+      "sections": [
+        {
+          "heading": "Damaged or faulty items",
+          "body": "If your order arrives damaged or faulty, you are entitled to a full refund. Please contact us within 7 days of receiving your order at Sanu.as.no@gmail.com with a description and photo of the damage. We will arrange the refund promptly. Return shipping costs for damaged items are covered by Sanu AS."
+        },
+        {
+          "heading": "Change of mind",
+          "body": "If you change your mind, you may request a store credit or an exchange within 7 days of receiving your order. The item must be unused, in its original condition, and returned in suitable packaging. Return shipping costs for change-of-mind returns are the responsibility of the customer."
+        },
+        {
+          "heading": "How to initiate a return",
+          "body": "To initiate a return or exchange, please contact us at Sanu.as.no@gmail.com within 7 days of receiving your order. Include your order details and the reason for your return. We will guide you through the next steps."
+        },
+        {
+          "heading": "Refund processing",
+          "body": "Approved refunds are processed back to the original payment method. Please allow a few business days for the amount to appear in your account after we have confirmed the return."
+        },
+        {
+          "heading": "Non-returnable items",
+          "body": "Items that have been used, washed, or are not in their original condition cannot be returned or exchanged."
+        }
+      ]
+    },
+    "paymentPolicy": {
+      "effectiveDate": "Effective date: 2026",
+      "sections": [
+        {
+          "heading": "Accepted payment methods",
+          "body": "We currently accept payment via Vipps. We aim to expand our payment options over time."
+        },
+        {
+          "heading": "When payment is taken",
+          "body": "Payment is collected in full at checkout, before your order is processed and dispatched. Your order will not be confirmed until payment has been successfully completed."
+        },
+        {
+          "heading": "Security",
+          "body": "All payment information is encrypted and handled securely. Sanu AS does not store your card or payment details on our systems. We take the protection of your financial information seriously."
+        },
+        {
+          "heading": "Pricing",
+          "body": "All prices on our website are listed in Norwegian kroner (NOK) and include VAT where applicable. Sanu AS reserves the right to adjust pricing at any time without prior notice. The price applicable to your order is the price displayed at the time of checkout."
+        },
+        {
+          "heading": "Failed or declined payments",
+          "body": "If your payment is declined, your order will not be processed. Please ensure your payment details are correct or contact your payment provider. You are welcome to reach out to us at Sanu.as.no@gmail.com if you need assistance."
+        }
+      ]
+    },
+    "termsConditions": {
+      "effectiveDate": "Effective date: 2026",
+      "sections": [
+        {
+          "heading": "About us",
+          "body": "This website is owned and operated by Sanu AS, org.nr. 936 706 525, Geitmyrsveien 73D, 0455 Oslo, Norway. By using our website or placing an order, you agree to these terms and conditions."
+        },
+        {
+          "heading": "Use of the website",
+          "body": "Our website is intended for personal and commercial use. You agree not to misuse the site, attempt to gain unauthorised access, or use it in any way that could damage or disrupt our services. We reserve the right to restrict or terminate access to the site at our discretion."
+        },
+        {
+          "heading": "B2B enquiries",
+          "body": "Businesses and retailers interested in carrying Sanu products are welcome to contact us directly at Sanu.as.no@gmail.com. All B2B orders and agreements are handled individually and are subject to separate terms agreed upon in writing."
+        },
+        {
+          "heading": "Personal data and privacy",
+          "body": [
+            "When you contact us, place an order, or submit any form on our website, you provide us with personal information such as your name, email address, and phone number. This information is used solely to process your order, respond to your enquiry, and improve our service.",
+            "We may track activity on our website such as pages visited and interactions in order to better understand how our site is used and to improve the user experience. This data is collected in aggregate and is not used to personally identify you beyond what is necessary for order fulfilment.",
+            "We do not sell or share your personal data with third parties for marketing purposes. For full details on how we handle your data, please refer to our Privacy Policy."
+          ]
+        },
+        {
+          "heading": "Intellectual property",
+          "body": "All content on this website, including text, images, product designs, and brand assets is the property of Sanu AS and may not be reproduced, distributed, or used without our prior written consent."
+        },
+        {
+          "heading": "Pricing and availability",
+          "body": "Sanu AS reserves the right to change prices, product availability, and product descriptions at any time without prior notice. In the event of a pricing error, we reserve the right to cancel the affected order and issue a full refund."
+        },
+        {
+          "heading": "Limitation of liability",
+          "body": "Sanu AS is not liable for any indirect or consequential loss arising from the use of our products or website beyond what is required by Norwegian consumer protection law. Our liability is limited to the value of the order in question."
+        },
+        {
+          "heading": "Governing law",
+          "body": "These terms and conditions are governed by Norwegian law. Any disputes shall be subject to the jurisdiction of Norwegian courts."
+        },
+        {
+          "heading": "Changes to these terms",
+          "body": "We may update these terms from time to time. The current version will always be available on our website. Continued use of our site following any update constitutes your acceptance of the revised terms."
+        },
+        {
+          "heading": "Contact",
+          "body": "For any questions regarding these terms, please contact us at Sanu.as.no@gmail.com"
+        }
+      ]
+    }
+  },
+  "brandStrip": {
+    "story": {
+      "title": "Our Story",
+      "body": "Every piece we create carries the spirit of our homeland from hand-woven textiles to ethically sourced materials. We blend tradition with modern design.",
+      "cta": "Read our story"
+    },
+    "ourCraft": {
+      "title": "Our Partners",
+      "body": "",
+      "cta": "Learn more"
+    },
+    "promise": {
+      "title": "Our Promise",
+      "body": "100% natural cotton. No microplastics. CE-certified safe for children from birth and up.",
+      "cta": "Read our promise"
+    }
+  },
+  "about": {
+    "back": "Back",
+    "story": {
+      "seoTitle": "Our story — Sanu ethical stuffed animals",
+      "title": "Our Story",
+      "lead": "Sanu is a Norwegian brand born from a deep connection between two cultures and a desire to offer high quality toys free from microplastics and harmful chemicals."
+    },
+    "ourCraft": {
+      "seoTitle": "Our Partners — Fairtrade production in Nepal",
+      "title": "Our Partners",
+      "lead": "We are a small Norwegian company that collaborates directly with World Fair Trade Organization certified manufacturers in Kathmandu, Nepal. All our products and animals are handmade in 100 percent cotton. They are free from micro-plastics, polyester and harmful chemicals. Every Sanu animal is safe for kids 0+, both for biting, snuggles and play! "
+    },
+    "promise": {
+      "seoTitle": "Our promise safe for your child. Honest about how.",
+      "title": "Our promise",
+      "lead": "Safe for your child. Honest about how. Every Sanu animal is made entirely from natural cotton and CE-certified to the European safety standard for children's products."
+    }
+  },
+  "ourCraftTimeline": {
+    "sectionLabel": "Our Partners",
+    "title": "How our toys are made",
+    "subtitle": "Every Sanu animal is handmade by the women of the Women's Skills Development Organisation (WSDO & Sana Hastakala) in Kathmandu, a Fairtrade-certified producer with a mission that goes beyond making toys.",
+    "intro": "Learn more about the production process led by WSDO below, who make our \"fantasy\" collection. Sana Hastakala also follows a similar production set-up.",
+    "stepLabel": "Step {{n}}",
+    "partner": {
+      "title": "Our production partner",
+      "p1": "Every Sanu animal is handcrafted by the women of the Women's Skills Development Organisation (WSDO & Sana Hastakala) in Kathmandu, Nepal, a Fair Trade certified producer with a mission that goes well beyond making toys.",
+      "p2": "WSDO & Sana Hastakala is dedicated to economic empowerment through craft. The women who make your child's toy work in safe, dignified conditions, receive fair wages, and have access to ongoing skills development. Their work is not a footnote in our supply chain, it is the foundation of everything Sanu is."
+    },
+    "partnership": {
+      "title": "Direct and transparent partnerships",
+      "p1": "We work directly with two producers: Women's Skills and Development Organization & Sana Hastakala. No intermediaries, no outsourced quality checks, no distance between us and the people who make our products. Our business manager, Shija visits the producers regularly, maintains ongoing relationships with the craftswomen, and ensures that every order placed with Sanu is one we are proud to stand behind.",
+      "p2": "WSDO & Sana Hastakala are dedicated to economic empowerment through handicraft. Fairtrade means that you can be sure of safe and trustworthy working conditions.",
+      "p3": "Each toy is hand-made but fear not; our stitches are robust and can handle rough play! All animals are unique and we consider that a feature, not a flaw. It is the mark of something genuinely made by hand. This is in contrast to industrialised stuffed animals made in large quantities and cheap fabrics."
+    },
+    "why": {
+      "title": "Why this matters",
+      "p1": "Fairtrade is not a marketing choice for us. It is a baseline requirement. We believe that the people who make children's toys deserve the same dignity and care we want those toys to represent.",
+      "p2": "When you buy a Sanu animal, you are directly supporting the livelihoods of skilled women in Nepal, investing in a supply chain that is transparent and ethical, and choosing a model of production that respects both people and the planet.",
+      "p3": "Craft done right takes time, skill, and fair conditions. We are not willing to compromise on any of them. Our toys carry the CE certification, the European standard for children's product safety. This means every Sanu animal has been assessed against strict requirements for the youngest users: no loose parts, no sharp edges, no harmful substances, no choking hazards. Safe for children from birth and upward. We do not treat safety as a compliance box. We treat it as a design principle."
+    },
+    "steps": {
+      "cotton": {
+        "title": "100% Cotton",
+        "body": "Every Sanu animal begins with pure cotton yarns sourced from India. The yarns are carefully dyed to match the signature colors of each animal and woven into durable fabrics. Made with no polyester, synthetic fibres, or microplastics, these toys are crafted from pure cotton that has been trusted and cherished for generations."
+      },
+      "cut": {
+        "title": "Hand-cut",
+        "body": "At the WSDO workshop in Pokhara, skilled artisans draw and hand-cut the patterns for each animal. Every piece is shaped with precision, experience, and attention to detail, ensuring that each Sanu companion starts its journey in the hands of dedicated craftspeople."
+      },
+      "stitch": {
+        "title": "Hand-stitched with care",
+        "body": "The women then shape, fill with 100% recycled cotton filling and stitch them together. We ensure the seams are strong and robust. Finally, we ask WSDO to help us place our own Sanu label on each animal."
+      },
+      "finish": {
+        "title": "Hand-finished one by one",
+        "body": "Each animal is hand-finished. No two are exactly alike and we see that as a feature, not a flaw. It's the mark of something genuinely made by hand."
+      },
+      "ship": {
+        "title": "On their way to you",
+        "body": "Shija helps to finalise the quality assurance process by checking for any flaws or loose seams. Finished friends are carefully packed and shipped."
+      }
+    }
+  },
+  "ourStoryPage": {
+    "sectionLabel": "Section 2 — Our Story",
+    "roots": {
+      "eyebrow": "The story behind Sanu",
+      "title": "A Norwegian brand with Himalayan roots",
+      "body": "In Nepali, Sanu means little one. It is a word full of tenderness and it is exactly the spirit we carry into every animal we make.",
+      "imageAlt": "A child holding a Sanu animal"
+    },
+    "began": {
+      "title": "Where it began",
+      "p1": "Our founder Nikita lived in Kathmandu for three years and worked at the Norwegian Embassy. She was consistently impressed by the local talent, handicrafts, vibrant colours in fabrics and beautiful products.",
+      "p2": "Every visit back to Norway, she brought handcrafted stuffed animals as gifts. Colourful, tactile, made with real skill. Friends noticed. Children loved them. And a quiet but persistent question took hold: where can we buy them and why are they not on the Norwegian market?",
+      "p3": "The more Nikita looked into conventional soft toys, the clearer the answer became and the more necessary it felt to do something about it. Most stuffed animals on the market are made from polyester and synthetic fillings, releasing microplastics with every wash and every hug. The materials that are supposed to be safe for children are quietly causing harm."
+    },
+    "founders": {
+      "eyebrow": "Founder and operations",
+      "title": "Nikita and Shija",
+      "intro": "Nikita is Sanu's founder and is based in Oslo, Norway. Shija leads operations from Kathmandu.",
+      "body": "In 2025, Nikita founded Sanu and brought Shija on board to lead operations from Kathmandu. Shija works closely and directly with our producers, visiting them regularly and ensuring the craft, the conditions, and the quality all reflect what Sanu stands for.",
+      "nikita": {
+        "name": "Nikita",
+        "role": "Founder, Norway",
+        "bio": "",
+        "imageAlt": "Portrait of Sanu founder Nikita"
+      },
+      "shija": {
+        "name": "Shija",
+        "role": "Operations, Kathmandu",
+        "bio": "",
+        "imageAlt": "Portrait of Shija, Sanu's operations lead in Kathmandu"
+      }
+    },
+    "quote": {
+      "text": "Sanu means \"the little one\" a word full of tenderness, and exactly the spirit we carry into every animal we make.",
+      "author": "From the founders"
+    },
+    "partnership": {
+      "eyebrow": "Built to last — as a brand and as a toy",
+      "title": "",
+      "p1": "Sanu is structured as a real cross-border operation rooted in Norway, produced ethically in Nepal, and built on a partnership that takes both sides seriously. We are not a hobby. We are a brand with a long-term commitment to changing what a stuffed animals can be.",
+      "p2": "\"Sanu\" means little one. Every decision we make is made with that little one in mind.",
+      "p3": "",
+      "imageAlt": "Sanu's team working together with artisans in Kathmandu"
+    }
+  },
+  "ourPromisePage": {
+    "problem": {
+      "eyebrow": "The problem with conventional plush toys",
+      "title": "Most soft toys today are quietly causing harm.",
+      "p1": "Most plush toys sold today are made from polyester a plastic-based material that releases microplastic fibres with every wash, every hug and every play moment. These particles are invisible. They accumulate. And they end up in our children's bodies and in our environment.",
+      "p2": "We started Sanu because we believed this was unacceptable and because we knew there was a better way.",
+      "imageAlt": "An artisan working on a Sanu animal"
+    },
+    "cotton": {
+      "eyebrow": "100% natural cotton. Nothing else.",
+      "title": "The fabric, the filling and the finishing.",
+      "p1": "Every Sanu animal is made entirely from natural cotton the fabric, the filling and the finishing. No polyester. No synthetic fibres. No chemical treatments. No microplastics.",
+      "p2": "Cotton is a material humans have used safely for thousands of years. It is soft, breathable, washable and gentle on skin, on children's developing immune systems and on the planet. It is also biodegradable, which means that when a Sanu animal has lived its full life, it doesn't sit in a landfill for hundreds of years.",
+      "imageAlt": "Natural cotton being prepared"
+    },
+    "certified": {
+      "eyebrow": "Certified safe from the very first moment",
+      "title": "Designed for the youngest hands.",
+      "p1": "Our toys are CE-certified the European safety standard for children's products. That means every Sanu animal is assessed against strict requirements for the youngest users: no loose parts, no sharp edges, no harmful substances, no choking hazards. Safe for children from birth and up.",
+      "p2": "We don't treat safety as a checkbox. We treat it as a design principle. Every material, every seam and every detail in a Sanu animal exists because it is right for the child holding it and right for the world that child will grow up in.",
+      "imageAlt": "Fairtrade certified workshop in Kathmandu"
+    },
+    "closing": {
+      "text": "“A toy that is safe for your child should also be safe for the planet. At Sanu, we refuse to separate the two.”"
+    }
+  },
+  "productsPage": {
+    "seoTitle": "All products — Sanu cotton toys from Nepal",
+    "seoDescription": "Browse all Sanu stuffed animals: handmade in 100% cotton, free from microplastics.",
+    "title": "All products",
+    "subtitle": "Explore the full collection of handmade stuffed animals from Nepal.",
+    "back": "Back",
+    "totalCount_one": "{{count}} product",
+    "totalCount_other": "{{count}} products",
+    "noAnimalTitle": "No animals here…",
+    "noAnimalBody": "Our little friends are currently exploring the Himalayas. Check back soon!",
+    "emptyTitle": "No animals here yet",
+    "emptyBody": "Our little friends are currently exploring the Himalayas. Check back soon!"
+  },
+  "newsletterPopup": {
+    "title": "Get 10% off your first order",
+    "description": "Sign up today and enjoy an exclusive 10% discount on your first purchase.",
+    "close": "Close",
+    "noThanks": "No thanks"
+  },
+  "newsletter": {
+    "subscribed": "Thanks! You're now subscribed to the newsletter",
+    "submitting": "Subscribing…",
+    "invalidEmail": "Please enter a valid email address",
+    "error": "Something went wrong. Please try again later."
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Got questions, feedback or just want to say hi? We'd love to hear from you!",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@email.com",
+    "message": "Message",
+    "messagePlaceholder": "Write your message here...",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thanks for your message! We'll reply as soon as we can",
+    "error": "Something went wrong. Try again or email us directly.",
+    "infoTitle": "Contact info",
+    "validation": {
+      "nameRequired": "Name is required",
+      "nameMax": "Max 100 characters",
+      "emailInvalid": "Invalid email address",
+      "emailMax": "Max 255 characters",
+      "messageRequired": "Message is required",
+      "messageMax": "Max 2000 characters"
+    }
+  },
+  "auth": {
+    "signIn": "Log in",
+    "signUp": "Create account",
+    "title": "Log in or create account",
+    "subtitle": "Save your delivery details and view purchase history. Totally optional.",
+    "email": "Email",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "signInFailed": "Could not log in",
+    "signedIn": "Signed in",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "signedUp": "Account created",
+    "confirmEmailToFinish": "Account created. Check your email to finish registration.",
+    "signUpFailed": "Could not create account",
+    "signUpFailedWithReason": "Could not create account: {{reason}}",
+    "continueAsGuest": "Continue as guest",
+    "account": "Account",
+    "myAccount": "My account",
+    "signOut": "Log out",
+    "forgotPassword": "Forgot password?",
+    "forgotPasswordHelp": "Enter your email and we'll send you a link to reset your password.",
+    "sendResetLink": "Send reset link",
+    "backToSignIn": "Back to sign in",
+    "resetEmailSent": "If the account exists, we've sent an email with instructions.",
+    "resetPasswordTitle": "Reset password",
+    "resetPasswordSubtitle": "Choose a new password for your account.",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "updatePassword": "Update password",
+    "passwordUpdated": "Password updated",
+    "verifyingLink": "Verifying link…",
+    "termsLabel": "By signing up you agree to our terms and conditions.",
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "invalidCredentials": "Wrong email or password.",
+      "emailNotConfirmed": "Please confirm your email before signing in.",
+      "userExists": "An account with this email already exists. Sign in instead.",
+      "rateLimit": "Too many attempts. Please wait and try again.",
+      "weakPassword": "Password is too weak. Use at least 6 characters.",
+      "pwnedPassword": "This password was found in a data breach. Please choose another.",
+      "invalidEmail": "Invalid email address.",
+      "network": "Network error. Check your connection and try again.",
+      "emailRequired": "Please enter your email address.",
+      "passwordMismatch": "Passwords do not match.",
+      "termsRequired": "You must accept the terms to continue."
+    }
+  },
+  "emailVerified": {
+    "seoTitle": "Email verified | Sanu",
+    "title": "Your email has been verified",
+    "subtitle": "Thank you! You can now shop at Sanu.",
+    "cta": "Go to Sanu.no"
+  },
+  "account": {
+    "seoTitle": "My account | Sanu",
+    "seoDescription": "My account and order history.",
+    "title": "My account",
+    "profile": "Profile",
+    "orders": "Order history",
+    "noOrders": "No orders yet.",
+    "save": "Save",
+    "saved": "Saved",
+    "saveFailed": "Could not save",
+    "productFallback": "Product"
+  },
+  "checkout": {
+    "back": "Back",
+    "title": "Checkout",
+    "deliveryMethod": "Delivery method",
+    "contactInfo": "Contact information",
+    "emailLabel": "Email",
+    "emailPlaceholder": "ola@example.com",
+    "emailHelp": "We'll send the order confirmation here.",
+    "shippingAddress": "Shipping address",
+    "pickupHeading": "Pick up your order (Free)",
+    "pickupBody": "Select a pickup location.",
+    "pickupLocation": "Pickup location",
+    "pickupAvailability": "Pickup available in store on Tuesdays and Saturdays.",
+    "openingHours": "Opening hours",
+    "choosePickupOption": "Choose pickup option",
+    "selectPickupLocation": "Choose a pickup location.",
+    "yourDetails": "Your details",
+    "billingAddress": "Billing address",
+    "billingSame": "Same as shipping address",
+    "gift": "Gift",
+    "promo": "Promo code",
+    "summary": "Order summary",
+    "totalLabel": "Total",
+    "paymentMethod": "Payment method",
+    "stripePayment": "Card",
+    "stripePaymentDescription": "Pay securely by card.",
+    "vippsPayment": "Vipps",
+    "vippsPaymentDescription": "Pay with Vipps.",
+    "payWithVipps": "Pay with Vipps",
+    "payNow": "Pay now",
+    "processing": "Processing…",
+    "termsNote": "By placing your order you accept our terms.",
+    "fillRequired": "Please fill in all required fields",
+    "paymentError": "Something went wrong with the payment. Try again.",
+    "emptyCart": "Your cart is empty",
+    "emptyCartBody": "Add some stuffed animals before going to checkout.",
+    "stockChecking": "Checking availability. Please wait a moment.",
+    "stockCheckFailed": "We could not check product availability. Please try again.",
+    "unavailableCartTitle": "Some items are no longer available",
+    "unavailableCartBody": "A product in your cart has sold out or the available quantity has changed. Please remove it before continuing to checkout.",
+    "unavailableCartToast": "Please remove sold-out items before checkout.",
+    "itemSoldOut": "This item is sold out.",
+    "itemStockChanged": "Only {{count}} left, but your cart has {{quantity}}.",
+    "removeItem": "Remove",
+    "backToShop": "Back to the shop",
+    "validation": {
+      "nameMin": "Name must be at least 2 characters",
+      "phoneInvalid": "Invalid phone number (8 digits)",
+      "addressMin": "Address must be at least 3 characters",
+      "streetMin": "Street name must be at least 2 characters",
+      "streetNumberRequired": "Street number is required",
+      "zipInvalid": "Postcode must be 4 digits",
+      "cityMin": "City must be at least 2 characters",
+      "emailInvalid": "Invalid email address"
+    }
+  },
+  "delivery": {
+    "delivery": "Delivery",
+    "deliveryDescription": "We ship with Posten/Bring",
+    "pickup": "Store pickup",
+    "pickupDescription": "Pick up the order yourself"
+  },
+  "address": {
+    "country": "Country",
+    "countryName": "Norway",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Ola Nordmann",
+    "phone": "Phone number",
+    "phonePlaceholder": "12345678",
+    "zip": "Postcode",
+    "zipPlaceholder": "0123",
+    "city": "City",
+    "cityPlaceholder": "Oslo",
+    "street": "Street name",
+    "streetPlaceholder": "Storgata",
+    "streetNumber": "Street number",
+    "streetNumberPlaceholder": "1B",
+    "invalidZip": "Invalid Norwegian postcode",
+    "lookupError": "Could not look up postcode. Try again."
+  },
+  "giftOption": {
+    "label": "This is a gift",
+    "description": "We'll wrap it nicely with a personal note.",
+    "fee": "+20 kr",
+    "messageLabel": "Gift message (optional)",
+    "messagePlaceholder": "Write a personal note…"
+  },
+  "promo": {
+    "placeholder": "Enter promo code",
+    "apply": "Apply",
+    "invalid": "Invalid promo code",
+    "applied": "Promo code \"{{code}}\" applied",
+    "percentOff": "{{value}}% off",
+    "fixedOff": "{{value}} kr off"
+  },
+  "summary": {
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "giftWrap": "Gift wrapping",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "quantity": "Quantity: {{count}}"
+  },
+  "orderSuccess": {
+    "verifying": "Confirming payment...",
+    "verifyingHelp": "This may take a few seconds.",
+    "thanks": "Thanks for your order!",
+    "thanksBody": "Payment received! We'll send you a confirmation by email.",
+    "orderNumber": "Order number:",
+    "backToShop": "Back to the shop",
+    "invalidLink": "Invalid link",
+    "invalidLinkBody": "This page requires a valid order number. Check your email for the order confirmation.",
+    "couldNotVerify": "Could not confirm payment",
+    "couldNotVerifyBody": "It can take a moment to process the payment. Try again shortly, or contact us at",
+    "tryAgain": "Try again",
+    "toShop": "To the shop"
+  },
+  "notFound": {
+    "title": "404",
+    "message": "Oops! Page not found",
+    "back": "Return to home"
+  },
+  "admin": {
+    "seo": {
+      "title": "Admin panel | Sanu",
+      "description": "Administration panel for Sanu."
+    },
+    "common": {
+      "back": "Back",
+      "cancel": "Cancel",
+      "logout": "Log out",
+      "close": "Close",
+      "print": "Print"
+    },
+    "tabs": {
+      "orders": "Orders",
+      "products": "Products",
+      "collections": "Collections",
+      "storefront": "Storefront",
+      "pickup": "Pickup",
+      "inventory": "Inventory",
+      "archive": "Archive",
+      "waitlist": "Waitlist",
+      "messages": "Messages",
+      "newsletter": "Newsletter",
+      "promo": "Promo codes",
+      "customers": "Customers",
+      "pageSettings": "Page settings"
+    },
+    "status": {
+      "pending": "Pending payment",
+      "payment_review": "Payment review",
+      "paid": "Paid",
+      "shipped": "Shipped",
+      "refunded": "Refunded",
+      "archived": "Archived"
+    },
+    "orders": {
+      "loadFailed": "Could not load orders",
+      "updateFailed": "Could not update status",
+      "statusUpdated": "Status updated to \"{{status}}\"",
+      "refundFailed": "Could not refund Vipps payment",
+      "refundSucceeded": "Vipps payment refunded",
+      "shipmentEmailSent": "Shipment email sent to {{email}}",
+      "shipmentEmailFailed": "Status was updated, but the shipment email could not be sent",
+      "packingSlipPopupBlocked": "Could not open packing slip. Check that popups are allowed.",
+      "noActive": "No active orders.",
+      "noArchived": "No archived orders.",
+      "all": "All",
+      "allOrders": "All orders",
+      "archivedOrders": "Archived orders",
+      "date": "Date",
+      "customer": "Customer",
+      "contact": "Contact",
+      "email": "Email",
+      "products": "Products",
+      "total": "Total",
+      "status": "Status",
+      "actions": "Actions",
+      "gift": "Gift",
+      "receipt": "Receipt",
+      "packingSlip": "Packing slip",
+      "archive": "Archive",
+      "restore": "Restore",
+      "delete": "Delete",
+      "deleteFailed": "Could not delete order",
+      "deleted": "Order deleted"
+    },
+    "confirm": {
+      "refundTitle": "Mark as refunded?",
+      "archiveTitle": "Archive order?",
+      "restoreTitle": "Restore order?",
+      "shippedTitle": "Mark as shipped?",
+      "deleteTitle": "Delete archived order?",
+      "refundDescription": "For Vipps orders, this refunds the payment first. For other orders, make sure the payment is already refunded before marking the order as refunded.",
+      "archiveDescription": "The order will be moved to the archive. You can restore it later.",
+      "restoreDescription": "The order will be restored to Paid status.",
+      "shippedDescription": "This marks the order as shipped and sends the customer an email saying the order has been shipped.",
+      "deleteDescription": "This permanently deletes the archived order and its order lines. Use this only for test or duplicate records.",
+      "refundAction": "Yes, mark as refunded",
+      "archiveAction": "Yes, archive",
+      "restoreAction": "Yes, restore",
+      "shippedAction": "Yes, mark as shipped",
+      "deleteAction": "Yes, delete"
+    },
+    "receipt": {
+      "print": "Print / Save PDF",
+      "title": "Sales receipt",
+      "saleNumber": "Order number:",
+      "orgNumber": "Org. no.:",
+      "saleDate": "Sale date",
+      "customer": "Customer",
+      "deliveryAddress": "Delivery address",
+      "billingAddress": "Billing address",
+      "pickup": "Pick up at Sanu",
+      "phone": "Phone:",
+      "giftOrder": "Gift order",
+      "giftWrap": "Gift wrapping",
+      "giftMessage": "Gift message",
+      "noGiftMessage": "No gift message",
+      "item": "Item",
+      "quantity": "Quantity",
+      "price": "Price",
+      "sum": "Sum",
+      "subtotalExVat": "Subtotal excl. VAT",
+      "vat": "VAT (25%)",
+      "discount": "Discount",
+      "shipping": "Shipping",
+      "free": "Free",
+      "totalInclVat": "Total incl. VAT",
+      "paymentMethod": "Payment method:",
+      "stripeCard": "Stripe (card)",
+      "manualOrder": "Manual order",
+      "status": "Status:",
+      "stripeRef": "Stripe ref:",
+      "legalNote": "This receipt is a sales document, cf. Section 10 of the Norwegian Accounting Act."
+    },
+    "packingSlip": {
+      "title": "Packing slip",
+      "description": "Packing slip for a Sanu order.",
+      "subtitle": "Delivery note for shipment",
+      "sender": "Sender",
+      "recipient": "Recipient",
+      "phone": "Phone:",
+      "email": "Email:",
+      "orderedBy": "Ordered by:",
+      "contents": "Contents",
+      "itemSingular": "item",
+      "itemPlural": "items",
+      "product": "Product",
+      "quantity": "Quantity",
+      "price": "Price",
+      "sum": "Sum",
+      "shipping": "Shipping",
+      "free": "Free",
+      "unknown": "Unknown",
+      "giftOrder": "Gift order wrap as gift",
+      "giftMessageForPackage": "Gift message (place in package)",
+      "noGiftMessage": "No gift message provided.",
+      "returnRight": "Right of withdrawal",
+      "returnText": "You have a 14-day right of withdrawal from the day you receive the item, cf. the Norwegian Right of Withdrawal Act. To use the right of withdrawal, you must notify us within the deadline. The item must be returned in substantially the same condition and quantity. Contact us at {{email}} to start a return.",
+      "thanks": "Thank you for shopping with us!"
+    },
+    "manualOrder": {
+      "button": "Manual order",
+      "title": "New manual order",
+      "customerName": "Customer name",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "zip": "Postcode",
+      "city": "City",
+      "addProduct": "Add product",
+      "selectProduct": "Select product...",
+      "priceEach": "kr/item",
+      "createPaid": "Create order (paid)",
+      "validationRequired": "Enter customer name, email, and at least one product",
+      "created": "Manual order created. Receipt will be sent by email",
+      "createFailed": "Could not create order"
+    },
+    "contact": {
+      "loading": "Loading messages…",
+      "title": "Contact messages",
+      "unread": "{{count}} unread",
+      "empty": "No messages yet.",
+      "markRead": "Mark read",
+      "writeReply": "Write reply",
+      "replyTo": "Reply to",
+      "copyText": "Copy text",
+      "copied": "Text copied to clipboard!",
+      "copiedShort": "Copied!",
+      "sendEmail": "Send email",
+      "emailSent": "Email sent to {{email}}",
+      "emailSendFailed": "Could not send contact reply",
+      "emptyReply": "Write a message before sending",
+      "replyTemplate": "Hei {{name}},\n\nTakk for at du tok kontakt med Sanu Norway.\n\nVi har mottatt meldingen din og svarer deg så raskt vi kan.\n\nVennlig hilsen,\nSanu Norway"
+    },
+    "newsletter": {
+      "titleWithCounts": "Newsletter ({{active}} active / {{total}} total)",
+      "loadFailed": "Could not load subscribers",
+      "deleteConfirm": "Delete this subscriber?",
+      "deleteFailed": "Could not delete",
+      "deleted": "Subscriber deleted",
+      "searchPlaceholder": "Search email or source...",
+      "exportCsv": "Export CSV",
+      "loading": "Loading...",
+      "empty": "No subscribers yet.",
+      "email": "Email",
+      "source": "Source",
+      "subscribedAt": "Subscribed",
+      "status": "Status",
+      "active": "Active",
+      "unsubscribed": "Unsubscribed",
+      "delete": "Delete"
+    },
+    "stockLog": {
+      "title": "Stock log {{product}}",
+      "empty": "No stock changes recorded yet.",
+      "time": "Time",
+      "change": "Change",
+      "reason": "Reason"
+    },
+    "waitlist": {
+      "emailTemplate": "Hei!\n\n{{product}} er nå tilgjengelig igjen hos Sanu Norway.\n\nBesøk https://Sanu.no for å se produktet.\n\nVennlig hilsen,\nSanu Norway",
+      "copied": "Text copied to clipboard!",
+      "copiedShort": "Copied!",
+      "copyText": "Copy text",
+      "sendEmail": "Send email",
+      "emailSent": "Email sent to {{email}}. Ask the customer to check spam/junk mail too.",
+      "emailSendFailed": "Could not send waitlist email",
+      "markFailed": "Could not mark as notified",
+      "markedNotified": "{{email}} marked as notified",
+      "emailRequiresStock": "Email can only be sent when this product is in stock.",
+      "moveToWaiting": "Move back to waiting",
+      "movedToWaiting": "Moved back to waiting",
+      "moveToWaitingFailed": "Could not move back to waiting",
+      "emailTo": "Email to",
+      "markAsNotified": "Mark as notified",
+      "loadFailed": "Could not load waitlist",
+      "empty": "No one on the waitlist yet.",
+      "stockStatus": "Stock status",
+      "registered": "Registered",
+      "notified": "Notified",
+      "waiting": "Waiting",
+      "sendNotification": "Send notification",
+      "writeMessage": "Write message",
+      "readyToNotify": "Ready to notify",
+      "noneWaiting": "No one is waiting right now.",
+      "noneNotified": "No one has been notified yet."
+    },
+    "promo": {
+      "loadFailed": "Could not load promo codes",
+      "enterCode": "Enter a code",
+      "valuePositive": "Value must be greater than 0",
+      "percentMax": "Percent cannot be over 100",
+      "usageLimitPositive": "Usage limit must be a positive number",
+      "minOrderNonNegative": "Minimum amount must be 0 or more",
+      "codeExists": "Code already exists",
+      "saveFailed": "Could not save",
+      "added": "Promo code \"{{code}}\" added",
+      "updateFailed": "Could not update",
+      "deleteConfirm": "Delete promo code \"{{code}}\"?",
+      "deleteFailed": "Could not delete",
+      "deleted": "Promo code deleted",
+      "expiredSuffix": "(expired)",
+      "addTitle": "Add new promo code",
+      "code": "Code",
+      "codePlaceholder": "E.g. LIZO",
+      "type": "Type",
+      "percent": "Percent (%)",
+      "fixed": "Kroner (kr)",
+      "percentLabel": "Percent",
+      "fixedLabel": "Kroner",
+      "value": "Value",
+      "expiresOptional": "Expiry date (optional)",
+      "usageLimitOptional": "Usage limit (optional)",
+      "minOrderOptional": "Minimum amount in kr (optional)",
+      "add": "Add",
+      "activeCodes": "Active promo codes",
+      "empty": "No promo codes yet.",
+      "usage": "Usage",
+      "minOrder": "Min. order",
+      "expires": "Expires",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "inventory": {
+      "loadFailed": "Could not load inventory status",
+      "invalidQuantity": "Invalid quantity",
+      "selectReason": "Select a reason for the change",
+      "updateFailed": "Could not update inventory",
+      "updated": "Inventory updated",
+      "reasons": {
+        "restock": "Restock",
+        "correction": "Manual correction",
+        "return": "Customer return",
+        "damaged": "Damaged/discarded",
+        "other": "Other"
+      },
+      "edit": "Edit",
+      "comingSoon": "Coming soon",
+      "lowStockBadge": "Few left",
+      "inStock": "In stock",
+      "showLog": "Show stock log",
+      "outOfStock": "Out of stock",
+      "lowStock": "Low stock (<5)",
+      "stockStatus": "Inventory status",
+      "productCount_one": "{{count}} product",
+      "productCount_other": "{{count}} products",
+      "stock": "Stock",
+      "lastUpdated": "Last updated",
+      "log": "Log",
+      "variantCount_one": "{{count}} variant",
+      "variantCount_other": "{{count}} variants",
+      "updateStock": "Update inventory",
+      "currentStock": "Current: {{count}} pcs",
+      "newQuantity": "New quantity",
+      "reason": "Reason for change",
+      "selectReasonPlaceholder": "Select reason...",
+      "pieces": "pcs",
+      "save": "Save"
+    },
+    "storefront": {
+      "loadFailed": "Could not load storefront settings",
+      "saveFailed": "Could not save storefront settings",
+      "saved": "Storefront settings saved",
+      "bannerTitle": "Top banner text",
+      "introNo": "Intro (Norwegian)",
+      "introEn": "Intro (English)",
+      "bodyNo": "Main text (Norwegian)",
+      "bodyEn": "Main text (English)",
+      "dealNo": "Deal text (Norwegian)",
+      "dealEn": "Deal text (English)",
+      "featuredTitle": "Featured animal",
+      "featuredProduct": "This week's favorite",
+      "autoFeatured": "Automatic fallback",
+      "featuredHelp": "Used in the homepage hero. If blank, the first available baby product is shown.",
+      "bestsellerTitle": "Bestseller automation",
+      "bestsellerHelp": "The database can refresh bestseller flags from paid and shipped sales in the current month.",
+      "refreshBestsellers": "Refresh now",
+      "bestsellerRefreshFailed": "Could not refresh bestsellers",
+      "bestsellerRefreshed": "Bestsellers refreshed from {{count}} product sales",
+      "save": "Save storefront"
+    },
+    "pickupLocations": {
+      "title": "Pickup locations",
+      "help": "Add and manage the locations customers can choose at checkout.",
+      "empty": "No pickup locations yet. Add one to enable store pickup at checkout.",
+      "name": "Store name",
+      "address": "Address",
+      "postalCode": "Postcode",
+      "city": "City",
+      "country": "Country",
+      "openingHours": "Opening hours",
+      "openingHoursPlaceholder": "e.g. Mon-Fri 10:00-18:00",
+      "active": "Active",
+      "add": "Add location",
+      "edit": "Edit location",
+      "save": "Save location",
+      "cancel": "Cancel",
+      "required": "Store name, address, postcode, and city are required.",
+      "added": "Pickup location added.",
+      "updated": "Pickup location updated.",
+      "loadFailed": "Could not load pickup locations.",
+      "saveFailed": "Could not save pickup location.",
+      "delete": "Delete location",
+      "deleteFailed": "Could not delete pickup location."
+    },
+    "product": {
+      "loadFailed": "Could not load products",
+      "namePriceRequired": "Name and price are required",
+      "updated": "Product updated",
+      "imageRequired": "Image is required for new products",
+      "created": "Product created",
+      "genericError": "Something went wrong",
+      "deleteFailed": "Could not delete product",
+      "deleted": "Product deleted",
+      "duplicated": "Product duplicated. Remember to change color and upload a new image",
+      "newProduct": "New product",
+      "image": "Image",
+      "name": "Name",
+      "category": "Category",
+      "published": "Published",
+      "hidden": "Hidden",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "confirm": "Confirm",
+      "categoryBaby": "Baby",
+      "categoryDog": "Dog",
+      "editProduct": "Edit product",
+      "family": "Product family",
+      "familyPlaceholder": "E.g. Ellie the Elephant",
+      "chooseExisting": "Choose existing",
+      "chooseFamily": "Choose product family",
+      "newFamily": "+ New",
+      "familyHelp": "Products in the same family are grouped as color variants",
+      "namePlaceholder": "E.g. Ellie the Elephant - Blue",
+      "shortDescription": "Short description",
+      "shortDescriptionPlaceholder": "Short text for the product card",
+      "longDescription": "Long description",
+      "longDescriptionPlaceholder": "Detailed product description",
+      "priceKr": "Price (kr)",
+      "collection": "Collection",
+      "color": "Color",
+      "colorPlaceholder": "F.eks. Fiolett, Blå, Rosa",
+      "colorEnPlaceholder": "E.g. Purple, Blue, Pink",
+      "colorEnHelp": "Shown when the visitor switches the site to English.",
+      "preview": "Preview: {{color}}",
+      "none": "none",
+      "colorHelp": "Used as the color dot on the storefront. Norwegian color names or hex code (#9B59B6).",
+      "saveChanges": "Save changes",
+      "createProduct": "Create product",
+      "publicStatus": "Public status",
+      "publicStatusHelp": "Admin controls this manually. Available uses stock; Coming soon stays visible but cannot be bought.",
+      "publicStatuses": {
+        "available": "Available for sale",
+        "coming_soon": "Coming soon"
+      }
+    },
+    "collections": {
+      "title": "Collections",
+      "newCollection": "New collection",
+      "loadFailed": "Could not load collections",
+      "nameRequired": "Norwegian name is required",
+      "invalidSlug": "Invalid slug",
+      "updated": "Collection updated",
+      "created": "Collection created",
+      "deleted": "Collection deleted",
+      "protectedCantDelete": "Protected collections cannot be deleted",
+      "deleteConfirm": "Delete collection \"{{label}}\"? Products in this collection must be moved first.",
+      "icon": "Icon",
+      "nameNo": "Name (NO)",
+      "nameEn": "Name (EN)",
+      "slug": "Slug",
+      "sortOrder": "Order",
+      "actions": "Actions",
+      "systemProtected": "System protected",
+      "edit": "Edit collection",
+      "fieldNameNo": "Name (Norwegian)",
+      "fieldNameEn": "Name (English)",
+      "protectedHint": "(protected)",
+      "slugAutoPlaceholder": "auto-generated from name",
+      "iconHelp": "Icon (Lucide name, e.g. TreePalm, Snowflake, Package)",
+      "sortLabel": "Sort order",
+      "save": "Save",
+      "cancel": "Cancel",
+      "tooltipProtected": "Protected",
+      "tooltipDelete": "Delete"
+    },
+    "customers": {
+      "title": "Customers",
+      "empty": "No registered customers yet.",
+      "exportCsv": "Export CSV",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "joined": "Joined",
+      "orders": "Orders",
+      "spend": "Total",
+      "view": "View",
+      "cart": "Active cart",
+      "cartEmpty": "Empty.",
+      "cartTotal": "Total",
+      "updated": "Updated",
+      "orderHistory": "Orders",
+      "noOrders": "No orders.",
+      "delete": "Delete account",
+      "deleteTitle": "Delete customer account?",
+      "deleteDescription": "This deletes {{name}}'s login account, profile, active cart, and admin sessions. Existing orders are kept for history and accounting.",
+      "deleteAction": "Yes, delete account",
+      "deleteFailed": "Could not delete customer account",
+      "deleted": "Customer account deleted"
+    }
+  },
+  "adminAuth": {
+    "title": "Admin login",
+    "seoTitle": "Administrator login | Sanu",
+    "seoDescription": "Login for Sanu administrators.",
+    "email": "Email",
+    "password": "Password",
+    "login": "Log in",
+    "loginFailed": "Login failed",
+    "notAdmin": "You don't have admin access.",
+    "tooManyRequests": "Too many attempts. Try again later.",
+    "sending": "Sending..."
+  }
+}

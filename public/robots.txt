@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /account
+Disallow: /checkout
+Disallow: /reset-password
+Disallow: /email-verified
+Disallow: /packing-slip/
+Disallow: /order-success
+
+Sitemap: https://sanu.no/sitemap.xml

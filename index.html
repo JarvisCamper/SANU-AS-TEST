@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="no" translate="no" class="notranslate">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
+    <meta name="google-site-verification" content="O0ymhPlzmtQpw0BpnQ6OjOZH2i4Y0UXlkH28pRTp4-4" />
+    <meta name="theme-color" content="#AED9E0" />
+
+    <!-- Security headers (meta-tag fallback; hosting may not expose HTTP header config) -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' https://js.stripe.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co https://*.r2.dev https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev; connect-src 'self' https://okpgpwxgmbzgktvleyhc.supabase.co wss://okpgpwxgmbzgktvleyhc.supabase.co https://api.stripe.com; frame-src https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
+    />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Permissions-Policy"
+      content='camera=(), microphone=(), geolocation=(), payment=(self "https://js.stripe.com")'
+    />
+
+    <title>Sanu Norway — Håndlagde kosedyr i 100 % bomull</title>
+    <meta
+      name="description"
+      content="Sanu lager trygge, håndlagde kosedyr i 100 % bomull. Mikroplastfrie soft toys fra Nepal, laget med kjærlighet av dyktige kvinner."
+    />
+    <meta name="author" content="Sanu AS" />
+    <!-- Canonical and hreflang are set per-route via react-helmet-async (see src/components/SEO.tsx) -->
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sanu Norway — Håndlagde kosedyr i 100 % bomull" />
+    <meta
+      property="og:description"
+      content="Trygge, mikroplastfrie kosedyr i 100 % bomull, håndlaget i Nepal."
+    />
+    <meta property="og:url" content="https://sanu.no/" />
+    <meta property="og:image" content="https://sanu.no/images/sanu-logo.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sanu håndlagde kosedyr fra Nepal" />
+    <meta property="og:locale" content="nb_NO" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:site_name" content="Sanu" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sanu Norway — Håndlagde kosedyr i 100 % bomull" />
+    <meta
+      name="twitter:description"
+      content="Trygge, mikroplastfrie kosedyr i 100 % bomull, håndlaget i Nepal."
+    />
+    <meta name="twitter:image" content="https://sanu.no/images/sanu-logo.png" />
+    <meta name="twitter:image:alt" content="Sanu håndlagde kosedyr fra Nepal" />
+
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <!-- Preload LCP hero image -->
+    <link rel="preload" as="image" href="/images/heroImages/ankle-biter.webp" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://sanu.no/#organization",
+        "name": "Sanu",
+        "legalName": "Sanu AS",
+        "alternateName": ["Sanu Norway", "Sanu Toys", "Sanu AS"],
+        "url": "https://sanu.no/",
+        "logo": "https://sanu.no/images/sanu-logo.png",
+        "image": "https://sanu.no/images/sanu-logo.png",
+        "description": "Håndlagde, mikroplastfrie kosedyr (soft toys) i 100 % bomull fra Nepal.",
+        "areaServed": "NO",
+        "sameAs": ["https://www.instagram.com/sanu_norway/"]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://sanu.no/#website",
+        "name": "Sanu",
+        "url": "https://sanu.no/",
+        "inLanguage": ["nb-NO", "en"],
+        "publisher": { "@id": "https://sanu.no/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://sanu.no/produkter?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

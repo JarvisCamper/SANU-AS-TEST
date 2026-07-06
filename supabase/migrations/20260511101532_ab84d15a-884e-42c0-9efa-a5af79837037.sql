@@ -1,0 +1,3 @@
+ALTER TABLE public.products
+  ADD COLUMN IF NOT EXISTS tagline text NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS tagline_en text NOT NULL DEFAULT '';

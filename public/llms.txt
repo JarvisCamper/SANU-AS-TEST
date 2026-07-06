@@ -1,0 +1,20 @@
+# Sanu
+
+> Sanu (Sanu Norway / Sanu AS) lager trygge, håndlagde kosedyr (soft toys) i 100 % bomull. Mikroplastfrie leker, Fairtrade-produsert av kvinner i Nepal.
+
+Sanu AS is a Norwegian brand selling handmade, microplastic-free stuffed animals for children and dogs. Toys are crafted from 100% cotton by the Women's Skills Development Organisation (WSDO & Sana Hastakala) in Kathmandu, Nepal.
+
+## Pages
+
+- [Home](/): Brand intro and featured stuffed animals.
+- [All products](/produkter): Full catalogue of stuffed animals.
+- [Our story](/om-oss/historie): How Sanu started and the people behind it.
+- [Our Partners](/om-oss/handverk): How each toy is made, step by step, with WSDO & Sana Hastakala in Nepal.
+- [Contact](/kontakt): Email, phone, Instagram and Oslo address.
+
+## Policies
+
+- [Shipping](/retningslinjer/frakt): Where we ship, costs, and delivery times.
+- [Returns & refunds](/retningslinjer/retur): 14-day right of withdrawal and damaged-item process.
+- [Payment](/retningslinjer/betaling): Accepted payment methods and pricing in NOK.
+- [Terms & conditions](/retningslinjer/vilkar): Legal terms for using the site and ordering.

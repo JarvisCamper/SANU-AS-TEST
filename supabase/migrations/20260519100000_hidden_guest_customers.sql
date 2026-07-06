@@ -1,0 +1,25 @@
+CREATE TABLE IF NOT EXISTS public.admin_hidden_guest_customers (
+  email text PRIMARY KEY,
+  hidden_by uuid REFERENCES auth.users(id) ON DELETE SET NULL,
+  hidden_at timestamptz NOT NULL DEFAULT now()
+);
+
+ALTER TABLE public.admin_hidden_guest_customers ENABLE ROW LEVEL SECURITY;
+
+CREATE POLICY "Admins can read hidden guest customers"
+  ON public.admin_hidden_guest_customers
+  FOR SELECT
+  TO authenticated
+  USING (public.has_role(auth.uid(), 'admin'::app_role));
+
+CREATE POLICY "Admins can hide guest customers"
+  ON public.admin_hidden_guest_customers
+  FOR INSERT
+  TO authenticated
+  WITH CHECK (public.has_role(auth.uid(), 'admin'::app_role));
+
+CREATE POLICY "Admins can unhide guest customers"
+  ON public.admin_hidden_guest_customers
+  FOR DELETE
+  TO authenticated
+  USING (public.has_role(auth.uid(), 'admin'::app_role));

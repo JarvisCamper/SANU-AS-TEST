@@ -1,0 +1,52 @@
+project_id = "okpgpwxgmbzgktvleyhc"
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.create-vipps-checkout]
+verify_jwt = false
+
+[functions.vipps-callback]
+verify_jwt = false
+
+[functions.refund-vipps-payment]
+verify_jwt = false
+
+[functions.delete-customer-account]
+verify_jwt = false
+
+[functions.cleanup-pending-orders]
+verify_jwt = false
+
+[functions.send-waitlist-notification]
+verify_jwt = false
+
+[functions.send-shipped-notification]
+verify_jwt = false
+
+[functions.send-contact-reply]
+verify_jwt = false
+
+[functions.send-order-confirmation]
+verify_jwt = false
+
+[functions.create-shipping-label]
+verify_jwt = false
+
+[functions.submit-contact]
+verify_jwt = false
+
+[functions.join-waitlist]
+verify_jwt = false
+
+[functions.subscribe-newsletter]
+verify_jwt = false
+
+[functions.validate-promo]
+verify_jwt = false
+
+[functions.process-email-queue]
+verify_jwt = true

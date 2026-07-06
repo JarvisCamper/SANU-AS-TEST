@@ -1,0 +1,175 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm eggshell background */
+    --background: 42 40% 96%;
+    --foreground: 30 30% 20%;
+
+    --card: 40 15% 99%;
+    --card-foreground: 30 30% 20%;
+
+    --popover: 40 15% 99%;
+    --popover-foreground: 30 30% 20%;
+
+    /* CTA/Primary: support teal #AED9E0 — calm, Scandi, pairs with cream */
+    --primary: 188 38% 72%;
+    --primary-foreground: 30 30% 15%;
+
+    /* Sections/Panels: warm cream shift for subtle layering */
+    --secondary: 42 45% 87%;
+    --secondary-foreground: 30 30% 20%;
+
+    --muted: 40 12% 94%;
+    --muted-foreground: 188 18% 40%;
+
+    /* Accent: coral #FFA69E — sparingly for badges, highlights */
+    --accent: 5 100% 81%;
+    --accent-foreground: 30 30% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 46 74% 92%;
+
+    --border: 40 15% 90%;
+    --input: 40 15% 90%;
+    --ring: 188 38% 72%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 40 20% 97%;
+    --sidebar-foreground: 30 30% 20%;
+    --sidebar-primary: 188 38% 72%;
+    --sidebar-primary-foreground: 30 30% 15%;
+    --sidebar-accent: 40 12% 94%;
+    --sidebar-accent-foreground: 30 30% 20%;
+    --sidebar-border: 40 15% 90%;
+    --sidebar-ring: 188 38% 72%;
+  }
+
+  .dark {
+    --background: 30 20% 10%;
+    --foreground: 46 50% 90%;
+
+    --card: 30 18% 14%;
+    --card-foreground: 46 50% 90%;
+
+    --popover: 30 18% 14%;
+    --popover-foreground: 46 50% 90%;
+
+    --primary: 188 35% 50%;
+    --primary-foreground: 30 20% 10%;
+
+    --secondary: 42 25% 22%;
+    --secondary-foreground: 46 50% 90%;
+
+    --muted: 30 15% 20%;
+    --muted-foreground: 188 15% 55%;
+
+    --accent: 5 70% 55%;
+    --accent-foreground: 30 20% 10%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 46 50% 90%;
+
+    --border: 30 15% 22%;
+    --input: 30 15% 22%;
+    --ring: 188 35% 50%;
+
+    --sidebar-background: 30 20% 10%;
+    --sidebar-foreground: 46 50% 90%;
+    --sidebar-primary: 188 35% 50%;
+    --sidebar-primary-foreground: 30 20% 10%;
+    --sidebar-accent: 30 15% 20%;
+    --sidebar-accent-foreground: 46 50% 90%;
+    --sidebar-border: 30 15% 22%;
+    --sidebar-ring: 188 35% 50%;
+  }
+}
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Nunito', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', sans-serif;
+  }
+}
+
+/* ── Custom decorative borders ──────────────────────────────────── */
+@layer utilities {
+  .border-dashed-stitch {
+    border-style: dashed;
+    border-width: 1.5px;
+    border-image-source: url("data:image/svg+xml,%3Csvg width='12' height='12' viewBox='0 0 12 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,6 Q3,3 6,6 T12,6' stroke='%23d6d3ce' fill='none' stroke-width='1' stroke-dasharray='4 4'/%3E%3C/svg%3E");
+  }
+}
+
+@layer utilities {
+  /* Subtle plaid — soft warm cream lines on the eggshell base */
+  .bg-plaid-soft {
+    background-color: hsl(var(--background));
+    background-image:
+      repeating-linear-gradient(
+        0deg,
+        hsl(30 25% 50% / 0.045) 0 1px,
+        transparent 1px 36px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        hsl(30 25% 50% / 0.045) 0 1px,
+        transparent 1px 36px
+      );
+  }
+
+  .bg-plaid-warm {
+    background-color: hsl(var(--secondary) / 0.35);
+    background-image:
+      repeating-linear-gradient(
+        0deg,
+        hsl(30 30% 35% / 0.06) 0 1px,
+        transparent 1px 28px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        hsl(30 30% 35% / 0.06) 0 1px,
+        transparent 1px 28px
+      );
+  }
+
+}
+
+/* Add to your global CSS temporarily */
+/* * {
+  outline: 1px solid rgba(255, 0, 0, 0.1);
+} */
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
